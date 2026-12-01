@@ -1,0 +1,217 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BEAUS COMPANY//K-Beauty Sale Calendar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:K-Beauty Sale Calendar (BEAUS COMPANY)
+BEGIN:VEVENT
+UID:jp-qoo10-q1-2026@beaus.co.kr
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20260227
+DTEND;VALUE=DATE:20260312
+SUMMARY:JP Qoo10 Mega Wari (1st)
+LOCATION:Qoo10 Japan
+DESCRIPTION:All-day\, local dates (Asia/Tokyo). Starts 17:00 local time\, e
+ nds 23:59. Checked 2026-12-01. Source: https://prtimes.jp/main/html/rd/p/0
+ 00000907.000022933.html
+URL:https://prtimes.jp/main/html/rd/p/000000907.000022933.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-oy-spring-2026@beaus.co.kr
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260308
+SUMMARY:KR Olive Young Sale (March)
+LOCATION:Olive Young
+DESCRIPTION:All-day\, local dates (Asia/Seoul). Stores nationwide and offic
+ ial online mall. Checked 2026-12-01. Source: https://cjnews.cj.net/?p=7416
+ 1
+URL:https://cjnews.cj.net/?p=74161
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-amazon-spring-2026@beaus.co.kr
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20260325
+DTEND;VALUE=DATE:20260401
+SUMMARY:US Amazon Big Spring Sale
+LOCATION:Amazon.com
+DESCRIPTION:All-day\, local dates (America/Los_Angeles). US event. Checked 
+ 2026-12-01. Source: https://www.aboutamazon.com/news/retail/amazon-big-spr
+ ing-sale-faq
+URL:https://www.aboutamazon.com/news/retail/amazon-big-spring-sale-faq
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-qoo10-q2-2026@beaus.co.kr
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260611
+SUMMARY:JP Qoo10 Mega Wari (2nd)
+LOCATION:Qoo10 Japan
+DESCRIPTION:All-day\, local dates (Asia/Tokyo). Starts 17:00 local time\, e
+ nds 23:59. Checked 2026-12-01. Source: https://prtimes.jp/main/html/rd/p/0
+ 00000948.000022933.html
+URL:https://prtimes.jp/main/html/rd/p/000000948.000022933.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-oy-summer-2026@beaus.co.kr
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20260531
+DTEND;VALUE=DATE:20260607
+SUMMARY:KR Olive Young Sale (June)
+LOCATION:Olive Young
+DESCRIPTION:All-day\, local dates (Asia/Seoul). Period stated in the offici
+ al release. Checked 2026-12-01. Source: https://cjnews.cj.net/선파우더
+ ·픽서·데오드란트-산다6월-올영세일-대/
+URL:https://cjnews.cj.net/%EC%84%A0%ED%8C%8C%EC%9A%B0%EB%8D%94%C2%B7%ED%94%
+ BD%EC%84%9C%C2%B7%EB%8D%B0%EC%98%A4%EB%93%9C%EB%9E%80%ED%8A%B8-%EC%82%B0%E
+ B%8B%A46%EC%9B%94-%EC%98%AC%EC%98%81%EC%84%B8%EC%9D%BC-%EB%8C%80/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-momo-618-2026@beaus.co.kr
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260701
+SUMMARY:TW momo 618 (EasyWallet payment partnership)
+LOCATION:momo x EasyWallet
+DESCRIPTION:All-day\, local dates (Asia/Taipei). Payment-partner period\, n
+ ot the full sale period\; conditions apply. Checked 2026-12-01. Source: ht
+ tps://www.easycard.com.tw/new?cls=1&id=1780452722
+URL:https://www.easycard.com.tw/new?cls=1&id=1780452722
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-amazon-prime-2026@beaus.co.kr
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20260623
+DTEND;VALUE=DATE:20260627
+SUMMARY:US Amazon Prime Day
+LOCATION:Amazon.com
+DESCRIPTION:All-day\, local dates (America/Los_Angeles). Prime members\; 00
+ :01 to 23:59 PDT. Checked 2026-12-01. Source: https://www.aboutamazon.com/
+ news/retail/amazon-prime-day-2026-date
+URL:https://www.aboutamazon.com/news/retail/amazon-prime-day-2026-date
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-qoo10-q3-2026@beaus.co.kr
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260910
+SUMMARY:JP Qoo10 Mega Wari (3rd)
+LOCATION:Qoo10 Japan
+DESCRIPTION:All-day\, local dates (Asia/Tokyo). Starts 17:00 local time\, e
+ nds 23:59. Checked 2026-12-01. Source: https://prtimes.jp/main/html/rd/p/0
+ 00000992.000022933.html
+URL:https://prtimes.jp/main/html/rd/p/000000992.000022933.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-oy-autumn-2026@beaus.co.kr
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20260830
+DTEND;VALUE=DATE:20260906
+SUMMARY:KR Olive Young Sale (September)
+LOCATION:Olive Young
+DESCRIPTION:All-day\, local dates (Asia/Seoul). Stores nationwide and offic
+ ial online mall. Checked 2026-12-01. Source: https://corp.oliveyoung.com/k
+ o/newsroom/press/328
+URL:https://corp.oliveyoung.com/ko/newsroom/press/328
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-amazon-fall-2026@beaus.co.kr
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261008
+SUMMARY:US Amazon Prime Big Deal Days
+LOCATION:Amazon.com
+DESCRIPTION:All-day\, local dates (America/Los_Angeles). Prime members. Che
+ cked 2026-12-01. Source: https://www.aboutamazon.com/news/retail/amazon-pr
+ ime-big-deals-day-2026-when-october-6-7
+URL:https://www.aboutamazon.com/news/retail/amazon-prime-big-deals-day-2026
+ -when-october-6-7
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-oy-black-2026@beaus.co.kr
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261108
+SUMMARY:KR Olive Young Black Friday
+LOCATION:Olive Young
+DESCRIPTION:All-day\, local dates (Asia/Seoul). Separate from the quarterly
+  Olive Young Sale. Checked 2026-12-01. Source: https://corp.oliveyoung.com
+ /ko/newsroom/editorial/338
+URL:https://corp.oliveyoung.com/ko/newsroom/editorial/338
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-momo-1111-2026@beaus.co.kr
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261112
+SUMMARY:TW momo Double 11 (peak benefits)
+LOCATION:momo
+DESCRIPTION:All-day\, local dates (Asia/Taipei). Peak benefit days\, not th
+ e full event period. Checked 2026-12-01. Source: https://corp.momo.com.tw/
+ news/news_page/1758
+URL:https://corp.momo.com.tw/news/news_page/1758
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-amazon-black-2026@beaus.co.kr
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261201
+SUMMARY:US Amazon Black Friday Week and Cyber Monday
+LOCATION:Amazon.com
+DESCRIPTION:All-day\, local dates (America/Los_Angeles). Starts 00:01 PST\;
+  full event period. Checked 2026-12-01. Source: https://www.aboutamazon.co
+ m/news/retail/when-is-amazon-black-friday-faq
+URL:https://www.aboutamazon.com/news/retail/when-is-amazon-black-friday-faq
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-qoo10-q4-2026@beaus.co.kr
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261203
+SUMMARY:JP Qoo10 Mega Wari (4th)
+LOCATION:Qoo10 Japan
+DESCRIPTION:All-day\, local dates (Asia/Tokyo). Starts 10:00 local time\, e
+ nds 23:59\; coupon validity differs. Checked 2026-12-01. Source: https://p
+ rtimes.jp/main/html/rd/p/000001025.000022933.html
+URL:https://prtimes.jp/main/html/rd/p/000001025.000022933.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-oy-winter-2026@beaus.co.kr
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261206
+SUMMARY:KR Olive Young Sale (December)
+LOCATION:Olive Young
+DESCRIPTION:All-day\, local dates (Asia/Seoul). Linked to the Olive Young A
+ wards. Checked 2026-12-01. Source: https://corp.oliveyoung.com/ko/newsroom
+ /press/386
+URL:https://corp.oliveyoung.com/ko/newsroom/press/386
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-cosme-2026@beaus.co.kr
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261204
+SUMMARY:JP @cosme BEAUTY DAY
+LOCATION:@cosme SHOPPING
+DESCRIPTION:All-day\, local dates (Asia/Tokyo). Online\, starts 12:00 local
+  time\, ends 23:59. Checked 2026-12-01. Source: https://www.cosme.com/camp
+ aign/beautyday/
+URL:https://www.cosme.com/campaign/beautyday/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

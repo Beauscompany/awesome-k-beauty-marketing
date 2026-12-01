@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this list or its data, please cite it as below."
+title: "Awesome K-Beauty Marketing"
+abstract: "Curated official resources for K-beauty marketing across 10 markets, with an open glossary (English, Korean, Japanese, Traditional Chinese) and a K-beauty sale calendar."
+type: dataset
+authors:
+  - name: "BEAUS COMPANY (뷰스컴퍼니)"
+    website: "https://beaus.co.kr/"
+repository-code: "https://github.com/Beauscompany/awesome-k-beauty-marketing"
+url: "https://beaus.co.kr/"
+license: CC-BY-4.0
+date-released: "2026-12-01"
+keywords:
+  - k-beauty
+  - korean beauty
+  - olive young
+  - beauty marketing
+  - influencer marketing
+  - glossary
+  - sale calendar

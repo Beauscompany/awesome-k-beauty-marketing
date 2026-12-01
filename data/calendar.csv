@@ -1,0 +1,25 @@
+id,event,country,platform,start,end,timezone,status,source_url,checked,note
+kr-oy-spring-2026,Olive Young Sale (March),KR,Olive Young,2026-03-01,2026-03-07,Asia/Seoul,confirmed,https://cjnews.cj.net/?p=74161,2026-12-01,Stores nationwide and official online mall
+kr-oy-summer-2026,Olive Young Sale (June),KR,Olive Young,2026-05-31,2026-06-06,Asia/Seoul,confirmed,https://cjnews.cj.net/선파우더·픽서·데오드란트-산다6월-올영세일-대/,2026-12-01,Period stated in the official release
+kr-oy-autumn-2026,Olive Young Sale (September),KR,Olive Young,2026-08-30,2026-09-05,Asia/Seoul,confirmed,https://corp.oliveyoung.com/ko/newsroom/press/328,2026-12-01,Stores nationwide and official online mall
+kr-oy-black-2026,Olive Young Black Friday,KR,Olive Young,2026-11-01,2026-11-07,Asia/Seoul,confirmed,https://corp.oliveyoung.com/ko/newsroom/editorial/338,2026-12-01,Separate from the quarterly Olive Young Sale
+kr-oy-winter-2026,Olive Young Sale (December),KR,Olive Young,2026-11-29,2026-12-05,Asia/Seoul,confirmed,https://corp.oliveyoung.com/ko/newsroom/press/386,2026-12-01,Linked to the Olive Young Awards
+jp-qoo10-q1-2026,Qoo10 Mega Wari (1st),JP,Qoo10 Japan,2026-02-27,2026-03-11,Asia/Tokyo,confirmed,https://prtimes.jp/main/html/rd/p/000000907.000022933.html,2026-12-01,"Starts 17:00 local time, ends 23:59"
+jp-qoo10-q2-2026,Qoo10 Mega Wari (2nd),JP,Qoo10 Japan,2026-05-29,2026-06-10,Asia/Tokyo,confirmed,https://prtimes.jp/main/html/rd/p/000000948.000022933.html,2026-12-01,"Starts 17:00 local time, ends 23:59"
+jp-qoo10-q3-2026,Qoo10 Mega Wari (3rd),JP,Qoo10 Japan,2026-08-28,2026-09-09,Asia/Tokyo,confirmed,https://prtimes.jp/main/html/rd/p/000000992.000022933.html,2026-12-01,"Starts 17:00 local time, ends 23:59"
+jp-qoo10-q4-2026,Qoo10 Mega Wari (4th),JP,Qoo10 Japan,2026-11-20,2026-12-02,Asia/Tokyo,confirmed,https://prtimes.jp/main/html/rd/p/000001025.000022933.html,2026-12-01,"Starts 10:00 local time, ends 23:59; coupon validity differs"
+jp-cosme-2026,@cosme BEAUTY DAY,JP,@cosme SHOPPING,2026-12-01,2026-12-03,Asia/Tokyo,confirmed,https://www.cosme.com/campaign/beautyday/,2026-12-01,"Online, starts 12:00 local time, ends 23:59"
+us-amazon-spring-2026,Amazon Big Spring Sale,US,Amazon.com,2026-03-25,2026-03-31,America/Los_Angeles,confirmed,https://www.aboutamazon.com/news/retail/amazon-big-spring-sale-faq,2026-12-01,US event
+us-amazon-prime-2026,Amazon Prime Day,US,Amazon.com,2026-06-23,2026-06-26,America/Los_Angeles,confirmed,https://www.aboutamazon.com/news/retail/amazon-prime-day-2026-date,2026-12-01,Prime members; 00:01 to 23:59 PDT
+us-amazon-fall-2026,Amazon Prime Big Deal Days,US,Amazon.com,2026-10-06,2026-10-07,America/Los_Angeles,confirmed,https://www.aboutamazon.com/news/retail/amazon-prime-big-deals-day-2026-when-october-6-7,2026-12-01,Prime members
+us-amazon-black-2026,Amazon Black Friday Week and Cyber Monday,US,Amazon.com,2026-11-19,2026-11-30,America/Los_Angeles,confirmed,https://www.aboutamazon.com/news/retail/when-is-amazon-black-friday-faq,2026-12-01,Starts 00:01 PST; full event period
+tw-momo-618-2026,momo 618 (EasyWallet payment partnership),TW,momo x EasyWallet,2026-06-01,2026-06-30,Asia/Taipei,confirmed,https://www.easycard.com.tw/new?cls=1&id=1780452722,2026-12-01,"Payment-partner period, not the full sale period; conditions apply"
+tw-momo-1111-2026,momo Double 11 (peak benefits),TW,momo,2026-11-10,2026-11-11,Asia/Taipei,confirmed,https://corp.momo.com.tw/news/news_page/1758,2026-12-01,"Peak benefit days, not the full event period"
+kr-oy-sale-2027,Olive Young Sale,KR,Olive Young,,,Asia/Seoul,tbd,,2026-12-01,2027 dates not announced as of the check date
+kr-oy-black-2027,Olive Young Black Friday,KR,Olive Young,,,Asia/Seoul,tbd,,2026-12-01,2027 dates not announced as of the check date
+jp-qoo10-2027,Qoo10 Mega Wari,JP,Qoo10 Japan,,,Asia/Tokyo,tbd,,2026-12-01,2027 dates not announced as of the check date
+jp-cosme-2027,@cosme BEAUTY DAY,JP,@cosme SHOPPING,,,Asia/Tokyo,tbd,,2026-12-01,2027 dates not announced as of the check date
+us-amazon-prime-2027,Amazon Prime Day,US,Amazon.com,,,America/Los_Angeles,tbd,,2026-12-01,2027 dates not announced as of the check date
+us-amazon-black-2027,Amazon Black Friday Week and Cyber Monday,US,Amazon.com,,,America/Los_Angeles,tbd,,2026-12-01,2027 dates not announced as of the check date
+tw-momo-618-2027,momo 618,TW,momo,,,Asia/Taipei,tbd,,2026-12-01,2027 dates not announced as of the check date
+tw-momo-1111-2027,momo Double 11,TW,momo,,,Asia/Taipei,tbd,,2026-12-01,2027 dates not announced as of the check date
