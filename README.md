@@ -37,6 +37,8 @@ Entries link to the responsible regulator, retailer, platform, publisher or serv
 | [`data/beauty-media.csv`](data/beauty-media.csv) | 90 media outlets by market (KR, US, JP, TW): 46 beauty media, 23 outlets that report Korea news and 21 Korea-travel media, with type, publisher, founding year, website, Instagram, an editorial K-beauty coverage level and one example article |
 | [`data/keyword-clusters.csv`](data/keyword-clusters.csv) | Google search demand for K-beauty in six markets (US, JP, TW, KR, HK, SG), grouped into 11 clusters as relative tiers, with example queries and who holds page one (no raw volumes) |
 
+The same files are mirrored as a dataset on Hugging Face: [Beausai/k-beauty-marketing](https://huggingface.co/datasets/Beausai/k-beauty-marketing). This GitHub repository is the source of truth.
+
 All files are UTF-8. Translations in the glossary are editorial equivalents, not official platform names unless the platform uses them.
 
 ## Olive Young entry and ADS
