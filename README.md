@@ -13,6 +13,7 @@ Public sources checked: **2026-12-01 KST**. Descriptions are in English; linked 
 - [Agency directories](#agency-directories)
 - [Japan: Qoo10 and @cosme](#japan-qoo10-and-cosme)
 - [Cosmetics regulation by market](#cosmetics-regulation-by-market)
+- [K-beauty search demand map](#k-beauty-search-demand-map)
 - [Key terms](#key-terms)
 - [Articles by BEAUS COMPANY](#articles-by-beaus-company)
 - [Contributing](#contributing)
@@ -33,6 +34,8 @@ Entries link to the responsible regulator, retailer, platform, publisher or serv
 | [`data/glossary.csv`](data/glossary.csv) | 60 K-beauty marketing terms in English, Korean, Japanese and Traditional Chinese (Taiwan), each with a one-line English definition and an official source URL |
 | [`data/calendar.csv`](data/calendar.csv) | 2026 sale events in KR, US, JP and TW (Olive Young Sale, Qoo10 Mega Wari, @cosme BEAUTY DAY, Amazon, momo) with official sources; 2027 rows stay `tbd` until dates are announced |
 | [`data/calendar.ics`](data/calendar.ics) | The 16 confirmed events as an all-day calendar you can import |
+| [`data/beauty-media.csv`](data/beauty-media.csv) | 90 media outlets by market (KR, US, JP, TW): 46 beauty media, 23 outlets that report Korea news and 21 Korea-travel media, with type, publisher, founding year, website, Instagram, an editorial K-beauty coverage level and one example article |
+| [`data/keyword-clusters.csv`](data/keyword-clusters.csv) | Google search demand for K-beauty in six markets (US, JP, TW, KR, HK, SG), grouped into 11 clusters as relative tiers, with example queries and who holds page one (no raw volumes) |
 
 All files are UTF-8. Translations in the glossary are editorial equivalents, not official platform names unless the platform uses them.
 
@@ -49,12 +52,142 @@ Product listing and advertising are separate decisions. Begin with the retailer'
 
 ## International beauty media
 
-Use these publications to follow industry developments. Inclusion does not promise coverage.
+<!-- media:start -->
+Inclusion does not promise coverage. The full table with type, founding year and Instagram is in [`data/beauty-media.csv`](data/beauty-media.csv). *K-beauty coverage* is our editorial reading of each outlet's recent stories (high / medium / low), with one example link.
 
-- **BeautyMatter** — [English · publisher-operated] Beauty industry news and analysis.
-  Source: [About BeautyMatter](https://www.beautymatter.com/about)
-- **Global Cosmetics News** — [English · publisher-operated] Reporting on cosmetics marketing, retail distribution, manufacturing and regulation.
-  Source: [About Global Cosmetics News](https://www.globalcosmeticsnews.com/about-us/)
+### Beauty media
+
+Beauty magazines and beauty news sites, by market.
+
+**Korea**
+
+- [Allure Korea](https://www.allurekorea.com/) — K-beauty coverage: high ([example](https://www.allurekorea.com/2026/02/23/k-%EB%B7%B0%ED%8B%B0-%EB%B8%8C%EB%9E%9C%EB%93%9C%EA%B0%80-%EC%9D%B4%EB%A0%87%EA%B2%8C-%EC%A7%84%ED%99%94%ED%96%88%EB%8B%A4%EA%B3%A0)).
+- [Cosmopolitan Korea](https://www.cosmopolitan.co.kr/) — K-beauty coverage: high ([example](https://www.cosmopolitan.co.kr/article/1912035)).
+- [Cosmorning](https://www.cosmorning.com/) — K-beauty coverage: high ([example](https://www.cosmorning.com/news/article.html?no=54047)).
+- [ELLE Korea](https://www.elle.co.kr/) — K-beauty coverage: high ([example](https://www.elle.co.kr/article/1892661)).
+- [Glowpick](https://www.glowpick.com/) — K-beauty coverage: high ([example](https://www.specialtimes.co.kr/news/articleView.html?idxno=486921)).
+- [Harper's BAZAAR Korea](https://www.harpersbazaar.co.kr/) — K-beauty coverage: high ([example](https://www.harpersbazaar.co.kr/article/1886725)).
+- [Hwahae](https://www.hwahae.co.kr/) — K-beauty coverage: high ([example](https://www.venturesquare.net/?p=1083577)).
+- [Jangup Shinmun](https://www.jangup.com/) — K-beauty coverage: high ([example](https://www.jangup.com/news/articleView.html?idxno=100605)).
+- [Marie Claire Korea](https://www.marieclairekorea.com/) — K-beauty coverage: high ([example](https://www.marieclairekorea.com/beauty/2026/03/the-next-k-beauty-3-k-marketing)).
+- [The Beauty Economy](https://www.thebk.co.kr/) — K-beauty coverage: high ([example](https://www.thebk.co.kr/news/articleView.html?idxno=313037)).
+- [COS'IN Korea](https://www.cosinkorea.com/) — K-beauty coverage: medium ([example](https://www.cosinkorea.com/news/article.html?no=58809)).
+- [Vogue Korea](https://www.vogue.co.kr/) — K-beauty coverage: medium ([example](https://www.vogue.co.kr/2026/08/06/%EA%B8%80%EB%A1%9C%EB%B2%8C-%EB%B3%B4%EA%B7%B8-%EB%B7%B0%ED%8B%B0-%EC%97%90%EB%94%94%ED%84%B0-16%EC%9D%B8%EC%9D%B4-%EB%A7%90%ED%95%98%EB%8A%94-k-%EB%B7%B0%ED%8B%B0)).
+- [W Korea](https://www.wkorea.com/) — K-beauty coverage: medium ([example](https://www.wkorea.com/2026/01/11/%EC%9E%90%EC%9C%A0%EB%A1%AD%EA%B3%A0-%ED%9E%99%ED%95%9C-%EC%A0%A0%EC%A7%80%EB%93%A4%EC%9D%98-k%EB%B7%B0%ED%8B%B0-%EB%B8%8C%EB%9E%9C%EB%93%9C-4)).
+- BEAUTY+ (Beautiful)
+
+**United States**
+
+- [Allure](https://www.allure.com) — K-beauty coverage: high ([example](https://milled.com/allure/6-k-beauty-best-of-beauty-winners-you-dont-want-to-miss-IAW9Wk9G13xQzGSc)).
+- [BeautyMatter](https://beautymatter.com) — K-beauty coverage: high ([example](https://beautymatter.com/articles/k-beauty-group-goodai-global-files-for-ipo)).
+- [Bustle](https://www.bustle.com) — K-beauty coverage: high ([example](https://www.bustle.com/beauty/best-korean-skin-care-products-2026)).
+- [Glossy](https://www.glossy.co) — K-beauty coverage: high ([example](https://www.glossy.co/beauty/selfridges-k-beauty-medicube-biodance-counters/)).
+- [NewBeauty](https://www.newbeauty.com) — K-beauty coverage: high ([example](https://www.newbeauty.com/view/k-beauty-beyond-10-step-routine)).
+- [Refinery29](https://www.refinery29.com/en-us) — K-beauty coverage: high ([example](https://www.refinery29.com/en-us/best-korean-beauty-gifts)).
+- [Soko Glam · The Klog](https://sokoglam.com/blogs/theklog) — K-beauty coverage: high ([example](https://sokoglam.com/blogs/theklog/korean-skin-treatments-seoul)).
+- [WWD / Beauty Inc](https://wwd.com/beauty-industry-news/) — K-beauty coverage: high ([example](https://wwd.com/beauty-industry-news/beauty-features/sephora-olive-young-reveal-brand-lineup-partnership-1239091767/)).
+- [Cosmopolitan](https://www.cosmopolitan.com) — K-beauty coverage: medium ([example](https://www.aol.com/articles/flew-6-000-miles-discover-184300862.html)).
+- [Marie Claire (US)](https://www.marieclaire.com) — K-beauty coverage: medium ([example](https://www.marieclaire.com/beauty/korean-beauty-next-generation/)).
+- [Into The Gloss](https://intothegloss.com) — K-beauty coverage: low.
+- [Byrdie](https://www.byrdie.com)
+
+**Japan**
+
+- [@cosme (アットコスメ)](https://www.cosme.net/) — K-beauty coverage: high ([example](https://www.venturesquare.net/en/991820)).
+- [LIPS (リップス)](https://lipscosme.com/) — K-beauty coverage: high ([example](https://www.zaikei.co.jp/releases/3255064/)).
+- [MAQUIA](https://maquia.hpplus.jp/) — K-beauty coverage: high ([example](https://maquia.hpplus.jp/skincare/news/124111/)).
+- [Mimi Beauty (旧 MimiTV)](https://mimitv.co.jp/) — K-beauty coverage: high ([example](https://ecnomikata.com/ecnews/marketing/46852/)).
+- [VOCE](https://i-voce.jp/) — K-beauty coverage: high ([example](https://i-voce.jp/feed/4490093/)).
+- [WWDJAPAN (WWDBEAUTY)](https://www.wwdjapan.com/) — K-beauty coverage: high ([example](https://www.wwdjapan.com/articles/2557087)).
+- [美的(BITEKI)](https://www.biteki.com/) — K-beauty coverage: high ([example](https://www.biteki.com/2157224/)).
+- [LDK the Beauty](https://360life.shinyusha.co.jp/) — K-beauty coverage: medium ([example](https://360life.shinyusha.co.jp/articles/-/54158)).
+- [otona ROSY Web (旧 &ROSY)](https://otonamuse.jp/otonarosy/) — K-beauty coverage: medium ([example](https://otonamuse.jp/otonarosy/278658/)).
+- [美ST](https://be-story.jp/)
+
+**Taiwan**
+
+- [@cosme TAIWAN (舊 UrCosme)](https://www.cosme.net.tw/) — K-beauty coverage: high ([example](https://www.ctee.com.tw/news/20241205701653-431207)).
+- [Bella 儂儂](https://www.bella.tw/) — K-beauty coverage: high ([example](https://www.bella.tw/articles/makeup/59046/3ce-founder-kim-sohee-situea-new-beauty-brand)).
+- [COSMOPOLITAN Taiwan 柯夢波丹](https://www.cosmopolitan.com/tw/beauty/) — K-beauty coverage: high ([example](https://www.cosmopolitan.com/tw/beauty/skin/g69658051/top1-2025-olive-young-must-buy/)).
+- [ELLE Taiwan 她雜誌](https://www.elle.com/tw/beauty/) — K-beauty coverage: high ([example](https://www.elle.com/tw/beauty/news/g65456238/olive-young-2025-top15-new/)).
+- [PopDaily 波波黛莉](https://www.popdaily.com.tw/beauty) — K-beauty coverage: high ([example](https://www.popdaily.com.tw/beauty/1652334)).
+- [VOGUE Taiwan](https://www.vogue.com.tw/beauty) — K-beauty coverage: high ([example](https://www.vogue.com.tw/article/%E9%9F%93%E5%9C%8B%E5%BD%A9%E5%A6%9D%E5%93%81%E7%89%8C)).
+- [Harper's BAZAAR Taiwan 哈潑時尚](https://www.harpersbazaar.com/tw/beauty/) — K-beauty coverage: medium ([example](https://www.harpersbazaar.com/tw/beauty/skincare/g64427424/2026-olive-young-masks/)).
+- [Marie Claire 美麗佳人](https://www.marieclaire.com.tw/beauty) — K-beauty coverage: medium ([example](https://www.marieclaire.com.tw/beauty/news/95853)).
+- [女人我最大 (TVBS)](https://woman.tvbs.com.tw/) — K-beauty coverage: medium ([example](https://woman.tvbs.com.tw/beauty/67286)).
+- [GirlStyle 台灣女生日常](https://www.girlstyle.com/tw) — K-beauty coverage: low ([example](https://girlstyle.com/tw/article/538349/2026-%E9%9F%93%E5%9C%8B-%E6%88%90%E5%88%86%E4%BF%9D%E9%A4%8A)).
+
+### Korea news for overseas readers
+
+Outlets in each market that regularly report Korean beauty and culture news.
+
+**United States**
+
+- [KED Global (The Korea Economic Daily Global Edition)](https://www.kedglobal.com) — K-beauty coverage: high ([example](https://www.kedglobal.com/beauty-cosmetics/newsView/ked202611030011)).
+- [Korea JoongAng Daily](https://koreajoongangdaily.joins.com) — K-beauty coverage: high ([example](https://www.koreajoongangdaily.com/business/olive-young-products-to-be-sold-at-580-us-sephora-stores/12809027)).
+- [The Korea Herald](https://www.koreaherald.com) — K-beauty coverage: high ([example](https://www.koreaherald.com/article/10928690)).
+- [The Korea Times](https://www.koreatimes.co.kr) — K-beauty coverage: high ([example](https://www.koreatimes.co.kr/southkorea/20260808/k-beauty-has-moved-beyond-the-skincare-aisle)).
+- [allkpop](https://www.allkpop.com) — K-beauty coverage: medium ([example](https://www.allkpop.com/article/2025/08/k-beauty-bets-on-male-idols-for-global-growth)).
+- [Character Media](https://charactermedia.com) — K-beauty coverage: medium ([example](https://charactermedia.com/olive-young-soon-to-open-first-u-s-stores-in-los-angeles/)).
+- [NextShark](https://nextshark.com) — K-beauty coverage: medium ([example](https://nextshark.com/stories/k-beauty-won-the-amazon-cart-the-real-prize-is-your-second-bottle)).
+- [Soompi](https://www.soompi.com) — K-beauty coverage: low ([example](https://www.soompi.com/article/1884787wpp/7-makeup-tutorials-straight-from-your-fave-k-pop-idols-to-get-that-gorgeous-glow)).
+
+**Japan**
+
+- [bibinews（ビビニュース）](https://bibinews.jp/) — K-beauty coverage: high ([example](https://bibinews.jp/tirtir-red-cushion-foundation/)).
+- [KOREA WAVE](https://koreawave.jp/) — K-beauty coverage: high ([example](https://koreawave.jp/%e9%9f%93%e5%9b%bd%e3%82%aa%e3%83%aa%e3%83%bc%e3%83%96%e3%83%a4%e3%83%b3%e3%82%b0%e3%80%81%e5%88%9d%e3%81%ae%e3%83%a1%e3%82%a4%e3%82%af%e7%89%b9%e5%8c%96%e5%ba%97%e3%82%92%e5%bc%98%e5%a4%a7%e3%81%ab/)).
+- [Korepo（コレポ）](https://korepo.com/) — K-beauty coverage: medium ([example](https://korepo.com/archives/1710871)).
+- [Kstyle](https://kstyle.com/) — K-beauty coverage: medium ([example](https://kstyle.com/article.ksn?articleNo=2275710)).
+- [wowKorea（ワウコリア）](https://www.wowkorea.jp/) — K-beauty coverage: medium ([example](https://www.wowkorea.jp/news/read/506838.html)).
+- [聯合ニュース 日本語版](https://jp.yna.co.kr/) — K-beauty coverage: medium ([example](https://jp.yna.co.kr/view/AJP20260702003100882)).
+- [DANMEE（ダンミ）](https://danmee.jp/) — K-beauty coverage: low ([example](https://danmee.jp/knews/k-beauty/snowman-photo/)).
+
+**Taiwan**
+
+- [ETtoday星光雲 · 日韓](https://star.ettoday.net/star-category/%E6%97%A5%E9%9F%93) — K-beauty coverage: high ([example](https://fashion.ettoday.net/news/3266410)).
+- [Kdaily 韓粉日常](https://thekdaily.com/) — K-beauty coverage: medium ([example](https://thekdaily.com/article/273046)).
+- [KSD 韓星網 (KoreaStarDaily)](https://www.koreastardaily.com/tc) — K-beauty coverage: medium ([example](https://www.koreastardaily.com/tc/news/159435)).
+- [TVBS新聞網 · 日韓爆米花](https://news.tvbs.com.tw/entertainment/jk-pop) — K-beauty coverage: medium ([example](https://news.tvbs.com.tw/world/4014585)).
+- [三立娛樂星聞 · 日韓 (日韓星球)](https://star.setn.com/category/45) — K-beauty coverage: medium ([example](https://www.setn.com/news/1813403)).
+- [韓聯社 中文 (韓國聯合通訊社)](https://cb.yna.co.kr/) — K-beauty coverage: medium ([example](https://cn.yna.co.kr/view/ACK20261124000400881)).
+- [Kpopn 韓娛最前線](https://www.kpopn.com/) — K-beauty coverage: low.
+- [自由時報 自由娛樂 · 日韓](https://ent.ltn.com.tw/jkpop) — K-beauty coverage: low ([example](https://news.ltn.com.tw/news/world/breakingnews/5348698)).
+
+### Travel to Korea
+
+Travel media and platforms that cover beauty shopping on trips to Korea.
+
+**United States**
+
+- [Creatrip (English)](https://creatrip.com/en) — K-beauty coverage: high ([example](https://creatrip.com/en/blog/14890)).
+- [Indagare](https://indagare.com) — K-beauty coverage: high ([example](https://indagare.com/article/k-beauty-seoul-travel-guide)).
+- [Korea Now (KTO New York Office)](https://koreanow.us) — K-beauty coverage: high ([example](https://www.prnewswire.com/news-releases/korea-tourism-organization-expands-korea-now-all-you-imagine-campaign-with-amorepacific-partnership-and-k-beauty-sweepstakes-302592245.html)).
+- [The Soul of Seoul](https://thesoulofseoul.net) — K-beauty coverage: high ([example](https://thesoulofseoul.net/olive-young-seongsu-a-tourists-guide-to-koreas-biggest-k-beauty-playground/)).
+- [VISITKOREA (Imagine Your Korea)](https://english.visitkorea.or.kr) — K-beauty coverage: high ([example](https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=177&vcontsId=1595975)).
+- [Lonely Planet](https://www.lonelyplanet.com) — K-beauty coverage: medium ([example](https://www.lonelyplanet.com/articles/skin-care-beauty-products-to-buy-korea)).
+- [National Geographic (Travel)](https://www.nationalgeographic.com/travel) — K-beauty coverage: medium ([example](https://www.nationalgeographic.com/travel/article/how-south-korea-has-become-the-best-destination-for-beauty-tourism)).
+
+**Japan**
+
+- [Creatrip (クリエイトリップ) 日本語版](https://creatrip.com/ja) — K-beauty coverage: high ([example](https://creatrip.com/ja/blog/14547)).
+- [VISITKOREA 日本語版 (韓国観光公社公式サイト)](https://japanese.visitkorea.or.kr/) — K-beauty coverage: high ([example](https://japanese.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=177&vcontsId=1595967)).
+- [コネスト (KONEST)](https://www.konest.com/) — K-beauty coverage: high ([example](https://www.konest.com/contents/hot_report_detail.html?id=17968)).
+- [VISIT SEOUL 日本語版 (ソウル市観光情報公式ウェブサイト)](https://japanese.visitseoul.net/) — K-beauty coverage: medium ([example](https://japanese.visitseoul.net/editorspicks/2026-seoulhealing/JPNr02hfl)).
+- [るるぶ&more.](https://rurubu.jp/andmore/) — K-beauty coverage: medium ([example](https://rurubu.jp/andmore/article/24921)).
+- [ソウルナビ (SEOULNAVI)](https://www.seoulnavi.com/) — K-beauty coverage: medium ([example](https://www.seoulnavi.com/special/80018671)).
+- [地球の歩き方 (Chikyu no Arukikata)](https://www.arukikata.co.jp/) — K-beauty coverage: medium ([example](https://www.arukikata.co.jp/webmagazine/300969/)).
+
+**Taiwan**
+
+- [Creatrip 探索你的韓國](https://creatrip.com/zh-TW) — K-beauty coverage: high ([example](https://creatrip.com/zh-TW/blog/14547)).
+- [Funliday 趣放假](https://www.funliday.com/posts/tw) — K-beauty coverage: high ([example](https://www.funliday.com/posts/oy_pdrn/)).
+- [VISITKOREA 韓國觀光公社 (台北支社)](https://big5chinese.visitkorea.or.kr/svc/main/index.do) — K-beauty coverage: high ([example](https://big5chinese.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=177&vcontsId=1595970)).
+- [XINMEDIA 欣傳媒](https://www.xinmedia.com) — K-beauty coverage: high ([example](https://www.xinmedia.com/article/306292)).
+- [KKday 旅遊生活誌](https://www.kkday.com/zh-tw/blog/) — K-beauty coverage: medium ([example](https://www.kkday.com/zh-tw/blog/194865/asia-korea-oliveyoung-mustbuy)).
+- [Visit Seoul 首爾市官方旅遊資訊網站 (繁體中文)](https://tchinese.visitseoul.net/) — K-beauty coverage: medium ([example](https://tchinese.visitseoul.net/exhibition/BEAUTY-IN-LAYERS/TCPk8e0mk)).
+- [食尚玩家 SuperTaste](https://supertaste.tvbs.com.tw) — K-beauty coverage: medium ([example](https://supertaste.tvbs.com.tw/asia/362008)).
+
+<!-- media:end -->
 
 ## Creator seeding programs
 
@@ -109,6 +242,28 @@ Official starting points, not a complete compliance checklist. Check the latest 
   Source: [Philippines FDA e-notification manual (PDF)](https://www.fda.gov.ph/wp-content/uploads/2021/03/Cosmetic-e-Notification-v.2.0-User-Manual-for-Applicants.pdf)
 - **MY — National Pharmaceutical Regulatory Agency (NPRA)** — Cosmetics hub with notification guidance and regulatory updates.
   Source: [NPRA cosmetics resources](https://www.npra.gov.my/index.php/my/cosmetic-main-page.html)
+
+## K-beauty search demand map
+
+<!-- keywords:start -->
+How people search for K-beauty on Google in six markets, grouped into 11 clusters (checked 2026-11-24). Raw search volumes are not published; each cluster and market gets a relative demand tier instead. The *top-10 mix* shows who currently holds page one for a sample of each cluster's queries. Full table: [`data/keyword-clusters.csv`](data/keyword-clusters.csv).
+
+| Cluster | Highest demand in | Top-10 mix (social·video / small sites / shops / media) | Example queries |
+| --- | --- | --- | --- |
+| Head terms (korean skincare, k-beauty) | US (very high), JP (high), TW (medium) | 13% / 38% / 24% / 21% | korean skin care, korean skincare skin, korean brand skin care products |
+| Product categories | US (very high), JP (very high), TW (high) | 26% / 33% / 28% / 13% | korean skincare serum, korean skincare moisturizer, korean moisturizer |
+| Rankings and best-of | US (very high), JP (high), TW (high) | 34% / 30% / 17% / 18% | great korean skin care products, best skin care korean, best korean skin care product |
+| Skin concerns and routines | US (high), JP (medium), TW (medium) | 33% / 27% / 28% / 12% | korean skin care routine, korean beauty trend glass skin, korean dry skin moisturizer |
+| Ingredients | US (high), JP (medium), TW (low) | 30% / 23% / 37% / 9% | korean vitamin c serum, korean silk peptide botox serum, k-beauty snail mucin |
+| Sales and promo codes | KR (high), US (medium), JP (low) | 27% / 31% / 32% / 10% | olive young promo code, discount korean skin care, olive young coupon |
+| Shopping on a trip to Korea | US (medium), JP (medium), TW (medium) | 34% / 31% / 18% / 18% | korean beauty products in korea, olive young seoul, olive young myeongdong |
+| Where to buy / near me | US (very high), JP (low), TW (low) | 25% / 20% / 50% / 5% | k-beauty outlet, mid-k beauty supply, korean skincare shopee |
+| Wholesale, suppliers and partnerships | US (medium), TW (low), KR (low) | 14% / 66% / 20% / 0% | k beauty supplier, wholesale korean skin care products, korean skin care wholesale |
+| Brand-name searches | US (high), JP (medium), TW (low) | – / – / – / – | (brand and retailer names, not listed) |
+| Olive Young name and store searches | US (very high), KR (very high), JP (high) | – / – / – / – | (brand and retailer names, not listed) |
+
+Top-10 mix = share of sampled page-one Google results by site type, so each row adds up to about 100%. Brand and retailer name searches are counted but their queries are not listed.
+<!-- keywords:end -->
 
 ## Key terms
 
