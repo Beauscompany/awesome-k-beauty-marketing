@@ -298,6 +298,10 @@ Maintainer-authored articles, not independent reporting. Each entry links to the
 
 Guides for brands entering Korea and for beauty creators. Newest first.
 
+- [Should creators choose an AI avatar, an AI character collab, or an AI assistant? | BROUND](https://beausglobal.com/creators/guide/creator-ai-avatar-character-assistant/)
+- [What to check before MCN company rankings — how to choose an MCN or creator agency | BROUND](https://beausglobal.com/creators/guide/mcn-company-ranking-how-to-choose/)
+- [10 things to check before signing an MCN contract — term, termination, revenue split, account rights | BROUND](https://beausglobal.com/creators/guide/mcn-contract-checklist/)
+- [Where should creators apply for Olive Young brand collaborations? — the casting order for Olive Young Sale | BROUND](https://beausglobal.com/creators/guide/oliveyoung-brand-collab-creator-apply/)
 - [Zero subscribers: where should a beauty creator start? | BROUND](https://beausglobal.com/creators/guide/beauty-creator-how-to-start/)
 - [What changes when AI characters and creators share one story world? | BROUND](https://beausglobal.com/creators/guide/ai-character-creator-story-world/)
 - [How to become a beauty influencer — commitment over numbers, in five stages | BROUND](https://beausglobal.com/creators/guide/beauty-influencer-how-to-start/)
