@@ -348,6 +348,12 @@ Guides for brands entering Korea and for beauty creators. Newest first.
 
 Columns and insight notes on Olive Young, creators and K-beauty marketing in Korea. Titles and summaries are in Korean. Newest first.
 
+- [쿠션 파운데이션, 올리브영에서 어떻게 팔렸나?](https://beaus.co.kr/column/2027-beauty-trend/cushion-foundation-trend/) — 쿠션 파운데이션은 올리브영에서 어떻게 소개됐을까. 뷰스컴퍼니 리포트로 할인과 리필, 취향 큐레이션, 팝업, 다이소 진출 기록을 살피고 신제품 준비 기준을 정리한다.
+- [수분크림은 어떻게 팔려 왔나? 2021~2026년 표현 변화](https://beaus.co.kr/column/2027-beauty-trend/moisturizing-skincare-trend/) — 올리브영 수분크림과 보습 화장품은 어떤 말로 소개됐을까? 뷰스컴퍼니 월간 리포트의 2021~2026년 기록을 따라 키트 판매부터 고민별 분류, 속수분 매대와 루틴까지 연도별로 비교한다.
+- [2026 화장품 수출 124억 달러 돌파, K-뷰티는 어디로?](https://beaus.co.kr/column/2027-beauty-trend/k-beauty-export-2026/) — 2026년 1~10월 화장품 수출액과 미국·중국의 변화, 영국·네덜란드·폴란드 증가율을 살펴본다. 식약처의 국가별 비중과 수출 시장을 고를 때 확인할 조건도 함께 정리한다.
+- [올리브영 어워즈 배지, 마케팅에 어떻게 활용할까?](https://beaus.co.kr/column/2027-beauty-trend/oliveyoung-awards/) — 올리브영 어워즈 2025의 수상 매대와 한정 기획을 살펴보고, 배지에 표시할 선정 범위와 광고 근거를 수상 후 30일 체크리스트로 정리한다.
+- [올영픽은 무엇을 골랐나: 2021~2026 리포트](https://beaus.co.kr/column/2027-beauty-trend/oliveyoung-oy-pick/) — 올영픽은 어떤 테마와 상품을 소개해 왔을까. 뷰스컴퍼니 리포트에 기록된 2021~2026년 카테고리와 혜택을 비교하고, 9월 쿠션 사례로 브랜드의 준비 과제를 살펴본다.
+- [유럽 화장품 수출, 영국 K-뷰티는 왜 늘었나?](https://beaus.co.kr/column/2027-beauty-trend/k-beauty-europe-uk-export/) — 유럽 화장품 수출에서 영국은 182.2%, 네덜란드는 294.8% 증가했다. 수출 통계와 틱톡샵 관찰을 바탕으로 유럽 진출의 소비력·유통·언어 조건을 짚는다.
 - [PDRN 화장품, 글루타치온·콜라겐은 어떻게 매대에 올랐나](https://beaus.co.kr/column/2027-beauty-trend/pdrn-glutathione-collagen-cosmetics/) — PDRN 화장품과 글루타치온·콜라겐 제품이 올리브영과 다이소에서 어떻게 소개됐는지 뷰스컴퍼니 월간 리포트로 비교한다. 광채 루틴부터 슬리핑팩, 먹는 필름의 구성과 가격까지 살펴본다.
 - [올리브영 100억 브랜드 116개, 입점 이후 무엇이 달랐나](https://beaus.co.kr/column/2027-beauty-trend/oliveyoung-100-billion-brands/) — 올리브영의 2025년 연매출 100억 원 이상 브랜드는 116개다. 1,000억 원 이상 브랜드와 팩클렌저·외국인 구매 사례를 살피고 매대·세일·1위 카피에서 준비할 기준을 정리한다.
 - [틴트는 어떻게 팔려 왔나: 증정부터 키링까지](https://beaus.co.kr/column/2027-beauty-trend/lip-tint-trend/) — 틴트는 구매 증정품과 행사 상품으로 소개되고 키링과도 결합됐다. 2022년 올영세일 매출부터 2026년 다이소 전용 라인까지 제품과 마케팅 기록을 살펴본다.
