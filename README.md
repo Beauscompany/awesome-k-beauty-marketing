@@ -348,6 +348,8 @@ Guides for brands entering Korea and for beauty creators. Newest first.
 
 Columns and insight notes on Olive Young, creators and K-beauty marketing in Korea. Titles and summaries are in Korean. Newest first.
 
+- [마스크팩은 어디서 팔릴까? 올리브영과 다이소의 매대 기록](https://beaus.co.kr/column/2027-beauty-trend/mask-pack-trend/) — 마스크팩은 어떤 매대에서 어떤 기준으로 팔릴까. 뷰스컴퍼니 리포트의 올리브영 진정·트러블 랭킹, 다이소 14매 구성, 명동 외국인 쇼핑 장면을 비교한다.
+- [세럼·앰플은 어떻게 팔렸나: 증정 세트부터 다이소까지](https://beaus.co.kr/column/2027-beauty-trend/serum-ampoule-trend/) — 뷰스컴퍼니 월간 리포트로 2021년 프리미엄 세럼 증정부터 2025년 다이소 스팟 세럼까지 살펴보고, 올리브영 매대와 증정·온라인 분류를 점검한다.
 - [올리브영 생활용품, 가전부터 식품까지 어떻게 소개됐나](https://beaus.co.kr/column/2027-beauty-trend/olive-young-lifestyle-products/) — 올리브영 생활용품과 식품은 어떤 분류와 상황으로 소개됐을까. 뷰스컴퍼니 월간 리포트를 바탕으로 가전·문구·건강용품 사례를 2021년부터 2026년까지 비교한다.
 - [버추얼 아이돌·e스포츠·배구, 다음 뷰티 팬덤 고르는 질문 3가지](https://beaus.co.kr/column/2027-beauty-trend/next-beauty-fandom/) — 고척돔 한 버추얼 아이돌 공연 예매자 99%가 여성이었고, LCK 시청자는 42% 늘었다. 뷰티 팬덤 마케팅 비용이 오르는 지금 배구·e스포츠·버추얼 아이돌 가운데 다음 후보를 고르는 질문 3가지를 정리했다.
 - [방한 중국인 관광객 대상 화장품 마케팅 대행사가 쓰는 3단계](https://beaus.co.kr/guide/china-visitors-buy-in-korea/) — 방한 중국인 305명 설문(뷰스컴퍼니, 2026.8). 83%는 오기 전 구매 계획을 세웠지만 브랜드까지 정한 사람은 25%. 출국 전 샤오홍슈에 없는 브랜드는 매장에서 후보에도 들기 어렵습니다.
