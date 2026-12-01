@@ -298,6 +298,9 @@ Maintainer-authored articles, not independent reporting. Each entry links to the
 
 Guides for brands entering Korea and for beauty creators. Newest first.
 
+- [Zero subscribers: where should a beauty creator start? | BROUND](https://beausglobal.com/creators/guide/beauty-creator-how-to-start/)
+- [What changes when AI characters and creators share one story world? | BROUND](https://beausglobal.com/creators/guide/ai-character-creator-story-world/)
+- [How to become a beauty influencer — commitment over numbers, in five stages | BROUND](https://beausglobal.com/creators/guide/beauty-influencer-how-to-start/)
 - [How can a beauty creator outside Korea work with Korean beauty brands?](https://beausglobal.com/guide/creator-work-with-korean-brands/) — Korean beauty brands do not pick overseas creators by country or follower count alone. They look at where your content spreads by language and whether those…
 - [How do you partner with a K-beauty agency in Korea?](https://beausglobal.com/guide/k-beauty-agency-partnership/) — Start by knowing which kind of partner you are — a creator, an agency or implementation partner, or a distributor, retailer or platform — because each…
 - [Entering Olive Young? What 53,000 Korean reviews say in words, beside the star rating](https://beausglobal.com/guide/korean-review-words/) — In 53,185 recent Olive Young reviews (Oct–Nov 2026), only 1.3% carried 1–2 stars but 3.4% contained a complaint word, so the wording flags problems that low…
