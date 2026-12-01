@@ -348,6 +348,13 @@ Guides for brands entering Korea and for beauty creators. Newest first.
 
 Columns and insight notes on Olive Young, creators and K-beauty marketing in Korea. Titles and summaries are in Korean. Newest first.
 
+- [올리브영 글로벌몰·미국몰 합산 회원 약 600만 명, 재구매로 이어질까?](https://beaus.co.kr/column/2027-beauty-trend/oliveyoung-global-mall/) — 올리브영 글로벌몰과 미국몰의 합산 회원 약 600만 명. 국가별 매출 증가율과 무료배송 기준을 살피고 방한 경험을 귀국 후 재구매로 연결할 브랜드의 준비 사항을 정리한다.
+- [올리브영N 성수 2026년 1~7월 외국인 매출 86%의 의미](https://beaus.co.kr/column/2027-beauty-trend/oliveyoung-n-seongsu/) — 올리브영N 성수의 2026년 1~7월 외국인 매출 비중 86%와 방문·체험 수치를 살펴본다. 성동구 소비 증가율을 함께 읽고 브랜드의 팝업·입점·콘텐츠 체크리스트를 정리한다.
+- [인천공항 올리브영 2터미널 위치·시간과 출국 동선](https://beaus.co.kr/column/2027-beauty-trend/oliveyoung-airport-stores/) — 인천공항 올리브영 2터미널점의 위치와 운영시간, 보안검색 전 방문 동선을 정리했다. 공항 매장의 역사와 방한객의 쇼핑·선물 목록에서 읽을 수 있는 브랜드 과제도 살펴본다.
+- [올리브영 오늘드림, 매장이 배송의 기반이 되기까지](https://beaus.co.kr/column/2027-beauty-trend/oliveyoung-today-dream-delivery/) — 올리브영 오늘드림은 세일 매대 안내에서 프리미엄 상품과 첫 구매 혜택으로 이어졌다. 뷰스컴퍼니 리포트와 올리브영 발표로 배송 서비스의 접점과 매장 기반을 살펴본다.
+- [핸드크림은 외국인 선물이 될 수 있을까? 지역 한정 기획 기준](https://beaus.co.kr/column/2027-beauty-trend/hand-cream-handcare-trend/) — 올리브영 핸드케어의 외국인 매출과 제주 한정 세트 사례를 살펴보고, 핸드크림 선물과 지역 한정 상품을 기획할 때 확인할 기준을 정리한다.
+- [더마 코스메틱은 누가 사나: 올리브영 K더모 외국인 매출 78%↑](https://beaus.co.kr/column/2027-beauty-trend/k-derma-cosmetics/) — 더마 코스메틱을 사는 방한 외국인을 올리브영 K더모 스킨케어 매출, 명동 매장과 리쥬란 사례로 살펴본다. 강남 소비의 맥락과 브랜드가 구매 전후에 점검할 질문도 정리한다.
+- [올리브영 쿠폰과 멤버십 등급: 브랜드가 확인할 조건](https://beaus.co.kr/column/2027-beauty-trend/oliveyoung-membership-coupon/) — 올리브영 쿠폰과 멤버십 등급별 혜택을 2021~2024년 과거 행사 기록으로 살펴본다. 발급 채널과 시각, 구매 조건을 비교하고 브랜드가 회원 혜택을 설계할 때 확인할 조건을 정리한다.
 - [쿠션 파운데이션, 올리브영에서 어떻게 팔렸나?](https://beaus.co.kr/column/2027-beauty-trend/cushion-foundation-trend/) — 쿠션 파운데이션은 올리브영에서 어떻게 소개됐을까. 뷰스컴퍼니 리포트로 할인과 리필, 취향 큐레이션, 팝업, 다이소 진출 기록을 살피고 신제품 준비 기준을 정리한다.
 - [수분크림은 어떻게 팔려 왔나? 2021~2026년 표현 변화](https://beaus.co.kr/column/2027-beauty-trend/moisturizing-skincare-trend/) — 올리브영 수분크림과 보습 화장품은 어떤 말로 소개됐을까? 뷰스컴퍼니 월간 리포트의 2021~2026년 기록을 따라 키트 판매부터 고민별 분류, 속수분 매대와 루틴까지 연도별로 비교한다.
 - [2026 화장품 수출 124억 달러 돌파, K-뷰티는 어디로?](https://beaus.co.kr/column/2027-beauty-trend/k-beauty-export-2026/) — 2026년 1~10월 화장품 수출액과 미국·중국의 변화, 영국·네덜란드·폴란드 증가율을 살펴본다. 식약처의 국가별 비중과 수출 시장을 고를 때 확인할 조건도 함께 정리한다.
