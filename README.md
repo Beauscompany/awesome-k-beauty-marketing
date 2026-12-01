@@ -348,6 +348,7 @@ Guides for brands entering Korea and for beauty creators. Newest first.
 
 Columns and insight notes on Olive Young, creators and K-beauty marketing in Korea. Titles and summaries are in Korean. Newest first.
 
+- [올리브영 체험단과 리뷰, 브랜드가 점검할 5가지](https://beaus.co.kr/column/2027-beauty-trend/oliveyoung-review-tester/) — 올리브영 체험단 32기의 신청·리뷰 조건과 탑리뷰어, 올 리뷰 챌린지, 올알랭 가이드 기록을 살펴보고 브랜드가 리뷰를 쌓기 전 점검할 기준을 정리한다.
 - [올리브영 글로벌몰·미국몰 합산 회원 약 600만 명, 재구매로 이어질까?](https://beaus.co.kr/column/2027-beauty-trend/oliveyoung-global-mall/) — 올리브영 글로벌몰과 미국몰의 합산 회원 약 600만 명. 국가별 매출 증가율과 무료배송 기준을 살피고 방한 경험을 귀국 후 재구매로 연결할 브랜드의 준비 사항을 정리한다.
 - [올리브영N 성수 2026년 1~7월 외국인 매출 86%의 의미](https://beaus.co.kr/column/2027-beauty-trend/oliveyoung-n-seongsu/) — 올리브영N 성수의 2026년 1~7월 외국인 매출 비중 86%와 방문·체험 수치를 살펴본다. 성동구 소비 증가율을 함께 읽고 브랜드의 팝업·입점·콘텐츠 체크리스트를 정리한다.
 - [인천공항 올리브영 2터미널 위치·시간과 출국 동선](https://beaus.co.kr/column/2027-beauty-trend/oliveyoung-airport-stores/) — 인천공항 올리브영 2터미널점의 위치와 운영시간, 보안검색 전 방문 동선을 정리했다. 공항 매장의 역사와 방한객의 쇼핑·선물 목록에서 읽을 수 있는 브랜드 과제도 살펴본다.
