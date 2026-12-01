@@ -339,6 +339,7 @@ Guides for brands entering Korea and for beauty creators. Newest first.
 
 Columns and insight notes on Olive Young, creators and K-beauty marketing in Korea. Titles and summaries are in Korean. Newest first.
 
+- [올리브영 생활용품, 가전부터 식품까지 어떻게 소개됐나](https://beaus.co.kr/column/2027-beauty-trend/olive-young-lifestyle-products/) — 올리브영 생활용품과 식품은 어떤 분류와 상황으로 소개됐을까. 뷰스컴퍼니 월간 리포트를 바탕으로 가전·문구·건강용품 사례를 2021년부터 2026년까지 비교한다.
 - [버추얼 아이돌·e스포츠·배구, 다음 뷰티 팬덤 고르는 질문 3가지](https://beaus.co.kr/column/2027-beauty-trend/next-beauty-fandom/) — 고척돔 한 버추얼 아이돌 공연 예매자 99%가 여성이었고, LCK 시청자는 42% 늘었다. 뷰티 팬덤 마케팅 비용이 오르는 지금 배구·e스포츠·버추얼 아이돌 가운데 다음 후보를 고르는 질문 3가지를 정리했다.
 - [방한 중국인 관광객 대상 화장품 마케팅 대행사가 쓰는 3단계](https://beaus.co.kr/guide/china-visitors-buy-in-korea/) — 방한 중국인 305명 설문(뷰스컴퍼니, 2026.8). 83%는 오기 전 구매 계획을 세웠지만 브랜드까지 정한 사람은 25%. 출국 전 샤오홍슈에 없는 브랜드는 매장에서 후보에도 들기 어렵습니다.
 - [뷰티 브랜드의 아이돌 팬덤 마케팅은 어떻게 하나요?](https://beaus.co.kr/guide/idol-fandom-marketing-for-beauty/) — 아이돌 팬덤 마케팅은 얼굴을 빌리는 광고에서 끝나지 않고, 팬이 사고 찾아오고 나누는 자리까지 만드는 일입니다. 모델 계약과 촬영, 굿즈, 구매와 응모, 영상통화 사인회, 커피차와 팝업, 옥외광고를 하나로 잇습니다. 인지도보다 팬덤의 구매 방식과 제품 이미지, 계약 범위를 함께…
