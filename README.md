@@ -348,6 +348,9 @@ Guides for brands entering Korea and for beauty creators. Newest first.
 
 Columns and insight notes on Olive Young, creators and K-beauty marketing in Korea. Titles and summaries are in Korean. Newest first.
 
+- [릴스 제작 업체 고르는 법: 어느 계정에 올릴 것인가](https://beaus.co.kr/column/reels-production-company-guide/) — 릴스 제작 견적은 게시 계정부터 나눠 받는다. 브랜드 계정용 제작과 크리에이터 협찬은 성과·권리·광고 표기 기준이 다르다.
+- [숏폼 대행, 편당 단가보다 먼저 물어야 할 것](https://beaus.co.kr/column/shortform-agency-guide/) — 숏폼대행은 여러 크리에이터와 제품의 각도를 시험하고, 평소를 넘긴 영상을 찾는 일이다. 대행 범위와 비용 비교 기준을 살펴본다.
+- [인플루언서 시딩, 발송 수보다 분모를 먼저 봐야 하는 이유](https://beaus.co.kr/column/influencer-seeding-guide/) — 시딩은 제외 이유와 수령자 중 게시 비율을 같은 셈법으로 비교한다. 유료 협찬에 넘길 크리에이터와 사용 각도를 찾는 방법을 정리했다.
 - [올리브영 체험단과 리뷰, 브랜드가 점검할 5가지](https://beaus.co.kr/column/2027-beauty-trend/oliveyoung-review-tester/) — 올리브영 체험단 32기의 신청·리뷰 조건과 탑리뷰어, 올 리뷰 챌린지, 올알랭 가이드 기록을 살펴보고 브랜드가 리뷰를 쌓기 전 점검할 기준을 정리한다.
 - [올리브영 글로벌몰·미국몰 합산 회원 약 600만 명, 재구매로 이어질까?](https://beaus.co.kr/column/2027-beauty-trend/oliveyoung-global-mall/) — 올리브영 글로벌몰과 미국몰의 합산 회원 약 600만 명. 국가별 매출 증가율과 무료배송 기준을 살피고 방한 경험을 귀국 후 재구매로 연결할 브랜드의 준비 사항을 정리한다.
 - [올리브영N 성수 2026년 1~7월 외국인 매출 86%의 의미](https://beaus.co.kr/column/2027-beauty-trend/oliveyoung-n-seongsu/) — 올리브영N 성수의 2026년 1~7월 외국인 매출 비중 86%와 방문·체험 수치를 살펴본다. 성동구 소비 증가율을 함께 읽고 브랜드의 팝업·입점·콘텐츠 체크리스트를 정리한다.
