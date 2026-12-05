@@ -298,6 +298,8 @@ Maintainer-authored articles, not independent reporting. Each entry links to the
 
 Guides for brands entering Korea and for beauty creators. Newest first.
 
+- [K-beauty Campaign Brief Template](https://beausglobal.com/guide/k-beauty-campaign-brief/) — Complete a Korean beauty campaign brief in your browser. Edit the product, buyer, channel, scope, budget and measurement fields, then copy your draft.
+- [Korean Beauty Creator Handoff Template](https://beausglobal.com/guide/korean-beauty-creator-content-handoff/) — Prepare a creator campaign handoff in your browser. Record the approved version, delivery scope, review, publication, usage status and reporting, then copy…
 - [Should creators choose an AI avatar, an AI character collab, or an AI assistant? | BROUND](https://beausglobal.com/creators/guide/creator-ai-avatar-character-assistant/)
 - [What to check before MCN company rankings — how to choose an MCN or creator agency | BROUND](https://beausglobal.com/creators/guide/mcn-company-ranking-how-to-choose/)
 - [10 things to check before signing an MCN contract — term, termination, revenue split, account rights | BROUND](https://beausglobal.com/creators/guide/mcn-contract-checklist/)
