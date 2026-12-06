@@ -350,6 +350,7 @@ Guides for brands entering Korea and for beauty creators. Newest first.
 
 Columns and insight notes on Olive Young, creators and K-beauty marketing in Korea. Titles and summaries are in Korean. Newest first.
 
+- [토너패드 트렌드: 110여 개 패드 대전부터 화잘먹까지](https://beaus.co.kr/column/2027-beauty-trend/toner-pad-trend/) — 토너패드는 어떻게 피부 고민별 분류와 사용 상황으로 소개됐나. 2022년 올리브영 패드 대전부터 2025년 화잘먹, 2026년 다이소 기록까지 살핀다.
 - [바디 보습 트렌드: 72시간·48시간에서 대용량·환절기까지](https://beaus.co.kr/column/2027-beauty-trend/body-moisturizer-trend/) — 바디 보습 소구는 어떻게 달라졌을까? 뷰스컴퍼니 올리브영 리포트의 2021~2024년 기록을 바탕으로 보습 시간, 대용량과 오늘드림, 환절기 선택 제안과 인텐시브 보습라인을 비교한다.
 - [올리브영 기획전 사례 8가지, 층별 체험과 기획 기준](https://beaus.co.kr/column/2027-beauty-trend/oliveyoung-brand-promotion-cases/) — 올리브영 매장 기획전 사례 8가지를 층별로 비교한다. 사진 촬영과 피부 테스트부터 색상 조합, 시향, 시즌 참여까지 살펴보고 기획 체크리스트를 정리했다.
 - [릴스 제작 업체 고르는 법: 어느 계정에 올릴 것인가](https://beaus.co.kr/column/reels-production-company-guide/) — 릴스 제작 견적은 게시 계정부터 나눠 받는다. 브랜드 계정용 제작과 크리에이터 협찬은 성과·권리·광고 표기 기준이 다르다.
