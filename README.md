@@ -350,6 +350,7 @@ Guides for brands entering Korea and for beauty creators. Newest first.
 
 Columns and insight notes on Olive Young, creators and K-beauty marketing in Korea. Titles and summaries are in Korean. Newest first.
 
+- [뷰티 IP 협업 가이드: 크리에이터 IP와 캐릭터 IP 차이·올리브영 사례](https://beaus.co.kr/column/creator-character-ip-beauty-collab/) — 올리브영 산리오 협업 참여 브랜드 매출 +60%. 뷰티 브랜드의 크리에이터 IP·캐릭터 IP 협업 차이, 계약 전 5가지, 크리에이터와 AI 캐릭터를 한 세계관에 묶은 사례를 정리했다.
 - [선스틱·선스프레이, 올리브영 선케어는 어떻게 달라졌나](https://beaus.co.kr/column/2027-beauty-trend/sunscreen-format-trend/) — 뷰스컴퍼니 월간 올리브영 리포트로 선크림과 선쿠션, 선스틱·선스프레이의 랭킹 진입부터 선미스트·선파우더가 소개된 여름 매대까지 비교한다.
 - [토너패드 트렌드: 110여 개 패드 대전부터 화잘먹까지](https://beaus.co.kr/column/2027-beauty-trend/toner-pad-trend/) — 토너패드는 어떻게 피부 고민별 분류와 사용 상황으로 소개됐나. 2022년 올리브영 패드 대전부터 2025년 화잘먹, 2026년 다이소 기록까지 살핀다.
 - [바디 보습 트렌드: 72시간·48시간에서 대용량·환절기까지](https://beaus.co.kr/column/2027-beauty-trend/body-moisturizer-trend/) — 바디 보습 소구는 어떻게 달라졌을까? 뷰스컴퍼니 올리브영 리포트의 2021~2024년 기록을 바탕으로 보습 시간, 대용량과 오늘드림, 환절기 선택 제안과 인텐시브 보습라인을 비교한다.
