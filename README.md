@@ -351,6 +351,7 @@ Guides for brands entering Korea and for beauty creators. Newest first.
 
 Columns and insight notes on Olive Young, creators and K-beauty marketing in Korea. Titles and summaries are in Korean. Newest first.
 
+- [올리브영 마케터 직무, 필요한 역량 4가지와 신입 준비법](https://beaus.co.kr/column/oliveyoung-marketer-skills/) — 올리브영 마케터 직무의 핵심 역량은 행사 달력·리뷰 자산·리테일미디어 숫자·매대를 읽는 힘이다. 월초 올영픽 상품이 평균 22.1계단 오른 36주 집계와 CJ뉴스룸 공개 직무 설명, 신입 4주 연습법을 정리했다.
 - [올리브영 입점 후 매출이 안 날 때, 막힌 구간 찾는 4단계 진단 (2026)](https://beaus.co.kr/guide/oliveyoung-sales-diagnosis/) — 올리브영 입점 후 매출이 안 나면 노출·전환·리뷰·재구매 4구간 중 막힌 곳부터 찾는다. 36주 상위 100 기록(16,045회)에서 20주 이상 상위 20에 남은 상품은 3개였다. 첫 한 달 순서와 행사·광고 시점을 정리했다.
 - [왕홍 마케팅 대행사 고르는 법: 구매가 어디서 일어나는지부터](https://beaus.co.kr/column/wanghong-agency-how-to-choose/) — 왕홍 마케팅 대행사는 중국 현지 라이브 판매형, 해외 직판형, 방한 동선형으로 나뉜다. 2025년 방한 중국인 548만 명, 11월엔 중국 23개 지역에서 한국 여행사 영업이 열렸다. 직접 계약, 蒲公英·星图 공식 플랫폼, 광고 책임·샘플 통관 계약, 상담 때 물을 5가지를 정리했다.
 - [뷰티 IP 협업 가이드: 크리에이터 IP와 캐릭터 IP 차이·올리브영 사례](https://beaus.co.kr/column/creator-character-ip-beauty-collab/) — 올리브영 산리오 협업 참여 브랜드 매출 +60%. 뷰티 브랜드의 크리에이터 IP·캐릭터 IP 협업 차이, 계약 전 5가지, 크리에이터와 AI 캐릭터를 한 세계관에 묶은 사례를 정리했다.
