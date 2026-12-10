@@ -298,6 +298,7 @@ Maintainer-authored articles, not independent reporting. Each entry links to the
 
 Guides for brands entering Korea and for beauty creators. Newest first.
 
+- [TikTok Shop K-beauty Agency: How to Choose One](https://beausglobal.com/guide/tiktok-shop-k-beauty-agency/) — How to choose a TikTok Shop K-beauty agency: 3 kinds of agency, the TikTok and FDA rules a Korean brand meets first, 5 checks before signing and what fees…
 - [K-beauty Campaign Brief Template](https://beausglobal.com/guide/k-beauty-campaign-brief/) — Complete a Korean beauty campaign brief in your browser. Edit the product, buyer, channel, scope, budget and measurement fields, then copy your draft.
 - [Korean Beauty Creator Handoff Template](https://beausglobal.com/guide/korean-beauty-creator-content-handoff/) — Prepare a creator campaign handoff in your browser. Record the approved version, delivery scope, review, publication, usage status and reporting, then copy…
 - [Should creators choose an AI avatar, an AI character collab, or an AI assistant? | BROUND](https://beausglobal.com/creators/guide/creator-ai-avatar-character-assistant/)
