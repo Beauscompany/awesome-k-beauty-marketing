@@ -298,6 +298,10 @@ Maintainer-authored articles, not independent reporting. Each entry links to the
 
 Guides for brands entering Korea and for beauty creators. Newest first.
 
+- [Anua Ambassador Program: Join & Get Paid (ARUMY)](https://beausglobal.com/guide/anua-ambassador-program/) — The Anua ambassador program runs on ARUMY: no follower minimum, 3 campaign types (seeding, mission, commission), PayPal payouts and a 45-day wait on sales.
+- [Medicube Ambassador Program 2026: How to Apply](https://beausglobal.com/guide/medicube-ambassador-program/) — How the medicube ambassador program works: 1 TikTok or Instagram Professional account, rewards for approved posts, 90-day points and content rights.
+- [StyleKorean Affiliate Program: Rates & Payout](https://beausglobal.com/guide/stylekorean-affiliate-program/) — StyleKorean affiliate program pay, checked line by line: 10.5% on new customers, 4.5% on returning ones, a US$20 cash-out and a December 28 deadline.
+- [YesStyle Influencer Program 2026: Rates & Payout](https://beausglobal.com/guide/yesstyle-influencer-program/) — YesStyle influencer program explained with worked examples: 5% code vs 10% link commission, 4% on repeat orders, 3 tiers, US$20 cash-out and the 30-day cookie.
 - [Korean Skincare Affiliate Programs 2026: Rates & Payouts](https://beausglobal.com/guide/korean-skincare-affiliate-programs/) — How Korean skincare affiliate programs pay creators in 2026: Olive Young's 3 tracks (5–13%, 3–11%, Rakuten US), Amazon and TikTok Shop rates, 7 terms to get…
 - [Beauty PR agency for Korean skincare brands in the US](https://beausglobal.com/guide/beauty-pr-agency/) — What a beauty PR agency does for a Korean skincare brand entering the US: how PR, influencer marketing and seeding differ, five jobs to check, when a launch…
 - [Influencer seeding for K-beauty brands in the US: process and expectations](https://beausglobal.com/guide/influencer-seeding/) — How influencer seeding works for a Korean beauty brand launching in the US: the four steps from creator list to measurement, what results to expect, the…
