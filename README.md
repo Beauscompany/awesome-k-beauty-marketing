@@ -354,6 +354,7 @@ Guides for brands entering Korea and for beauty creators. Newest first.
 
 Columns and insight notes on Olive Young, creators and K-beauty marketing in Korea. Titles and summaries are in Korean. Newest first.
 
+- [리테일 미디어 대행사 고르는 법: 올리브영 광고·체험단 기준표](https://beaus.co.kr/column/oliveyoung-retail-media-agency/) — 리테일 미디어 대행사는 올리브영 안 광고·협력광고·체험단을 한 행사 일정에 놓고 결과를 나눠 보고하는지로 고른다. 업체 유형 4가지, 준비 일정, 계약 전 확인 항목을 표로 정리했다.
 - [체험단 사이트 고르는 법, 화장품 브랜드가 볼 4가지](https://beaus.co.kr/column/tryout-site-how-to-choose/) — 화장품·뷰티 브랜드가 체험단 사이트를 고르는 법. 후기가 남는 자리 기준 4유형(블로그·인스타 릴스·판매처 리뷰·카페 커뮤니티) 비교, 모집 공고 날짜 4개, 경제적 이해관계 표시, 성과 기록, 대행과 직접 운영 기준.
 - [공구 사이트 vs 인스타 공구, 브랜드가 고르는 6가지 기준](https://beaus.co.kr/column/gongu-site-brand-guide/) — 화장품 공구를 공구 사이트(플랫폼)로 열지 인스타 공구(크리에이터 홍보·외부 판매 페이지 주문)로 열지, 운영 여력과 크리에이터 사용 경험을 기준으로 고르고 정산·반품·가격·표시 의무를 계약 전에 정하는 법.
 - [유튜브 스폰서 광고 비용, 견적 항목과 종류 보는 법](https://beaus.co.kr/column/youtube-sponsored-ad-cost/) — 유튜브 스폰서 광고 비용은 크리에이터마다 개별 견적이다. 기본 3개 항목(기획·제작·게시비)과 선택 항목(사용권·매체비)이 무엇에 따라 커지는지, 유료 프로모션 분류, 인스트림 과금, 광고 표시, 성과 기준을 정리했다.
