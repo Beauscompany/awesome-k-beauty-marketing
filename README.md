@@ -358,6 +358,7 @@ Guides for brands entering Korea and for beauty creators. Newest first.
 
 Columns and insight notes on Olive Young, creators and K-beauty marketing in Korea. Titles and summaries are in Korean. Newest first.
 
+- [올리브영 입점 마케팅 대행사 고르는 기준 6가지: 36주 순위 기록으로 본 첫 90일](https://beaus.co.kr/column/oliveyoung-entry-agency-criteria/) — 올리브영 입점 마케팅 대행사는 입점 뒤 첫 90일의 행사·광고·콘텐츠 계획을 근거 자료와 함께 내놓는지로 고릅니다. 36주 온라인 상위 100 기록(브랜드 403곳)과 비교 기준 6가지, 유형별 범위, 미팅 질문 6개를 정리했습니다.
 - [인플루언서 마케팅 대행사 계약 전 확인할 것: 비용 구조 4가지·미팅 질문 7개](https://beaus.co.kr/column/influencer-marketing-agency-contract/) — 인플루언서 마케팅 대행사와 계약하기 전에 볼 것은 비용 구조, 2차 활용권, 광고 표시 책임, 보고 기준입니다. 뒷광고 의심 게시물의 위반 유형 중 39.4%가 표시 위치 문제였던 2024년 집계와 비용 구조 4가지 비교표, 미팅 질문 7가지를 정리했습니다.
 - [PDRN 2027년 전망, 흔해진 성분은 무엇으로 팔까](https://beaus.co.kr/column/pdrn-2027-outlook/) — PDRN은 2027년에도 올리브영에 남지만 크게 늘지는 않을 것으로 본다. 올리브영 톱100 집계와 매장 리포트로 크림은 줄고 팩은 늘어난 흐름, 브랜드가 먼저 정할 네 가지를 정리했다.
 - [제휴마케팅, 뷰티 브랜드가 수수료보다 먼저 정할 것](https://beaus.co.kr/column/affiliate-marketing-beauty-brand/) — 제휴마케팅은 팔린 만큼 수수료를 주는 방식이다. 뷰티 브랜드가 수수료율보다 먼저 정할 판매처 연결, 크리에이터 역할, 나라별 무게, 재구매 확인, 광고 표시를 협찬·공구와 나란히 표로 정리했다.
