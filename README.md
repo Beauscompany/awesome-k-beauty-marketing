@@ -298,6 +298,7 @@ Maintainer-authored articles, not independent reporting. Each entry links to the
 
 Guides for brands entering Korea and for beauty creators. Newest first.
 
+- [K-beauty US Expansion Agency: 5 Partner Roles](https://beausglobal.com/guide/k-beauty-us-expansion-partners/) — A K-beauty US launch needs 5 partner roles: US agent, importer, marketplace operator, creator casting and Seoul-side proof. Korean HS 3304 exports to the US…
 - [Anua Ambassador Program: Join & Get Paid (ARUMY)](https://beausglobal.com/guide/anua-ambassador-program/) — The Anua ambassador program runs on ARUMY: no follower minimum, 3 campaign types (seeding, mission, commission), PayPal payouts and a 45-day wait on sales.
 - [Medicube Ambassador Program 2026: How to Apply](https://beausglobal.com/guide/medicube-ambassador-program/) — How the medicube ambassador program works: 1 TikTok or Instagram Professional account, rewards for approved posts, 90-day points and content rights.
 - [StyleKorean Affiliate Program: Rates & Payout](https://beausglobal.com/guide/stylekorean-affiliate-program/) — StyleKorean affiliate program pay, checked line by line: 10.5% on new customers, 4.5% on returning ones, a US$20 cash-out and a December 28 deadline.
