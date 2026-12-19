@@ -359,6 +359,10 @@ Guides for brands entering Korea and for beauty creators. Newest first.
 
 Columns and insight notes on Olive Young, creators and K-beauty marketing in Korea. Titles and summaries are in Korean. Newest first.
 
+- [AI 콘텐츠 마케터는 무슨 일을 하나: 뷰스컴퍼니의 AI 직무 5가지](https://beaus.co.kr/column/ai-content-marketer/) — AI 콘텐츠 마케터는 AI로 콘텐츠를 만들고 성과를 보고 개선하는 일을 하며, 뷰스컴퍼니의 AI 직무 5가지에 속한다(뷰스컴퍼니 채용 기준 칼럼).
+- [올리브영 쇼핑 큐레이터, 브랜드는 어떻게 쓰나: 7%·24시간 구조와 준비할 4가지](https://beaus.co.kr/column/oliveyoung-shopping-curator/) — 올리브영 쇼핑 큐레이터는 외부 링크 클릭 후 24시간 안의 주문에 대해 추천 상품 기본 7%·다른 상품 3%를 큐레이터에게 보상하는 제휴 프로그램이다(올리브영 활동 가이드).
+- [AI 인플루언서 마케팅, 뷰티 브랜드가 먼저 볼 3가지: 사람과 함께 세우기·표시 설계·숫자 나눠 읽기(2026)](https://beaus.co.kr/column/ai-influencer-beauty-marketing/)
+- [2027 K-뷰티 플랫폼 달력: 틱톡샵·올리브영·아마존·Qoo10 행사 월별 정리](https://beaus.co.kr/column/2027-kbeauty-platform-calendar/) — 2027년 K-뷰티 판매 달력에서 가장 먼저 준비할 공식 계획은 2가지다. 틱톡샵 한국 정식 출시(2027년 3월 예정)와 올리브영 미국 자체매장 7곳 운영 목표(2027년 상반기)다(틱톡 뉴스룸 2026-12-10, CJ올리브영 2026-11-09). 큰 세일은 2027년…
 - [뷰티마케터 채용 기준: 뷰스컴퍼니가 경력과 함께 보는 3가지(2026)](https://beaus.co.kr/column/beauty-marketer-hiring-criteria/) — 뷰스컴퍼니는 뷰티마케터를 뽑을 때 경력과 함께 만든 결과물·회사를 읽고 온 깊이·AI 기본기를 본다. 2026년 지원자 5,075명, 서류 합격률 5.6%, 지금 열린 7개 자리와 지원 방법.
 - [타운홀 미팅, 영화관에서 해 봤더니: 대표 발표를 20분·17장으로 준비한 12월 타운홀](https://beaus.co.kr/column/townhall-meeting-cinema/) — 타운홀 미팅은 대표가 전 직원 앞에서 회사가 갈 방향을 말하고 질문을 받는 자리다. 뷰스컴퍼니는 2026년 12월 18일 이 자리를 영화관에서 열었다.
 - [2027 정미년 뜻: 60년 만에 돌아온 「붉은 양의 해」 쉽게 정리](https://beaus.co.kr/column/2027-jeongmi-year-meaning/) — 2027년은 정미년(丁未年)이다. 60년마다 한 번 돌아오는 해의 이름으로, 바로 앞 정미년은 1967년이었다. 앞 글자 「정」은 불, 뒤 글자 「미」는 양을 뜻해서 「붉은 양의 해」라고 부른다.
