@@ -298,6 +298,7 @@ Maintainer-authored articles, not independent reporting. Each entry links to the
 
 Guides for brands entering Korea and for beauty creators. Newest first.
 
+- [K-beauty Ambassador Programs Compared: 7 Brands for Creators](https://beausglobal.com/guide/k-beauty-ambassador-programs-compared/) — TIRTIR, Beauty of Joseon, Round Lab, COSRX, Biodance, medicube and Anua side by side: where you apply, who qualifies, what pay is public, what you owe.
 - [TIRTIR Affiliate Program 2026: How to Join TIRACLES](https://beausglobal.com/guide/tirtir-affiliate-program/) — TIRTIR's affiliate program, TIRACLES, runs on Shopify Collabs: a 5% base commission, a 5%+ code for followers and a one-time 35% creator discount. How to apply.
 - [Beauty of Joseon Ambassador Program: How to Apply (2026)](https://beausglobal.com/guide/beauty-of-joseon-ambassador-program/) — Beauty of Joseon's Creator Club page links to its ambassador form on Shopify Collabs. The club lists a 5-day window a quarter; separate terms set an 18+ rule.
 - [Round Lab Ambassador Program (#TeamBetterRound): How to Apply](https://beausglobal.com/guide/round-lab-ambassador-program/) — Round Lab's #TeamBetterRound: free products and up to 15% commission on code orders, for creators in the U.S. or Canada. Requirements and the affiliate link.
