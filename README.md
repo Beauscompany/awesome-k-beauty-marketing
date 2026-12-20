@@ -359,6 +359,7 @@ Guides for brands entering Korea and for beauty creators. Newest first.
 
 Columns and insight notes on Olive Young, creators and K-beauty marketing in Korea. Titles and summaries are in Korean. Newest first.
 
+- [K-뷰티 수출 지원에서 방한객 매출이 빠진 이유와 제언 3가지](https://beaus.co.kr/column/kbeauty-export-support-inbound-track/) — 2025년 화장품 수출 114억 달러(식약처 확정), 방한객 1,893만 명. 방한객이 국내 매장에서 산 화장품을 수출 성과로 인정하는 기준은 아직 보이지 않는다. K-뷰티 글로벌 No.1 도약 TF 수출지원 워킹그룹(2026.9.30)에 낸 제언 3가지를 공개 통계로 정리했다.
 - [AI 콘텐츠 마케터는 무슨 일을 하나: 뷰스컴퍼니의 AI 직무 5가지](https://beaus.co.kr/column/ai-content-marketer/) — AI 콘텐츠 마케터는 AI로 콘텐츠를 만들고 성과를 보고 개선하는 일을 하며, 뷰스컴퍼니의 AI 직무 5가지에 속한다(뷰스컴퍼니 채용 기준 칼럼).
 - [올리브영 쇼핑 큐레이터, 브랜드는 어떻게 쓰나: 7%·24시간 구조와 준비할 4가지](https://beaus.co.kr/column/oliveyoung-shopping-curator/) — 올리브영 쇼핑 큐레이터는 외부 링크 클릭 후 24시간 안의 주문에 대해 추천 상품 기본 7%·다른 상품 3%를 큐레이터에게 보상하는 제휴 프로그램이다(올리브영 활동 가이드).
 - [AI 인플루언서 마케팅, 뷰티 브랜드가 먼저 볼 3가지: 사람과 함께 세우기·표시 설계·숫자 나눠 읽기(2026)](https://beaus.co.kr/column/ai-influencer-beauty-marketing/)
