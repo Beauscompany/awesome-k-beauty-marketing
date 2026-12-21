@@ -366,6 +366,7 @@ Guides for brands entering Korea and for beauty creators. Newest first.
 
 Columns and insight notes on Olive Young, creators and K-beauty marketing in Korea. Titles and summaries are in Korean. Newest first.
 
+- [뷰티 브랜드 릴스 마케팅 전략 2026: 사례 3개로 고르는 운영 기준](https://beaus.co.kr/column/beauty-reels-strategy-2026/) — 뷰티 브랜드 릴스 전략은 인지·방문·구매 목표에 맞는 장면과 측정을 짝짓는다. 시장경제신문(2026-10-08)이 보도한 유이크 팝업 관련 릴스는 누적 약 600만 조회지만 방문 전환은 미공개다. 3개 사례와 유입 추적·판단 보류 기준을 정리했다.
 - [러쉬 공병 회수를 보상보다 다시 오는 동선으로 읽는 이유](https://beaus.co.kr/column/2027-beauty-trend/lush-return-habit/) — 러쉬 공병 회수를 보상 크기보다 반환 수고와 방문 동선으로 읽는다. Lush 보고 페이지 기준 FY 2025 회수 300만 개 이상, 26개 시장 운영 기록으로 화장품 회수 동선의 판단 기준을 정리했다.
 - [K-뷰티 수출 지원에서 방한객 매출이 빠진 이유와 제언 3가지](https://beaus.co.kr/column/kbeauty-export-support-inbound-track/) — 2025년 화장품 수출 114억 달러(식약처 확정), 방한객 1,893만 명. 방한객이 국내 매장에서 산 화장품을 수출 성과로 인정하는 기준은 아직 보이지 않는다. K-뷰티 글로벌 No.1 도약 TF 수출지원 워킹그룹(2026.9.30)에 낸 제언 3가지를 공개 통계로 정리했다.
 - [AI 콘텐츠 마케터는 무슨 일을 하나: 뷰스컴퍼니의 AI 직무 5가지](https://beaus.co.kr/column/ai-content-marketer/) — AI 콘텐츠 마케터는 AI로 콘텐츠를 만들고 성과를 보고 개선하는 일을 하며, 뷰스컴퍼니의 AI 직무 5가지에 속한다(뷰스컴퍼니 채용 기준 칼럼).
