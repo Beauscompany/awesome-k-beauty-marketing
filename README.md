@@ -298,6 +298,7 @@ Maintainer-authored articles, not independent reporting. Each entry links to the
 
 Guides for brands entering Korea and for beauty creators. Newest first.
 
+- [K-beauty Product Tester: Where to Apply, and 5 Things to Check First](https://beausglobal.com/creators/guide/k-beauty-product-tester/)
 - [Dr.Melaxin Ambassador Program 2026: Perks and How to Apply](https://beausglobal.com/guide/dr-melaxin-ambassador-program/) — Dr.Melaxin's US ambassador page, checked Dec 21, 2026: a $300 store-credit monthly reward, PR packages, and an Apply Now form that showed file not found.
 - [K-beauty Ambassador Programs Compared: 7 Brands for Creators](https://beausglobal.com/guide/k-beauty-ambassador-programs-compared/) — TIRTIR, Beauty of Joseon, Round Lab, COSRX, Biodance, medicube and Anua side by side: where you apply, who qualifies, what pay is public, what you owe.
 - [TIRTIR Affiliate Program 2026: How to Join TIRACLES](https://beausglobal.com/guide/tirtir-affiliate-program/) — TIRTIR's affiliate program, TIRACLES, runs on Shopify Collabs: a 5% base commission, a 5%+ code for followers and a one-time 35% creator discount. How to apply.
