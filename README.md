@@ -366,6 +366,8 @@ Guides for brands entering Korea and for beauty creators. Newest first.
 
 Columns and insight notes on Olive Young, creators and K-beauty marketing in Korea. Titles and summaries are in Korean. Newest first.
 
+- [틱톡 에이전시 고르는 법: 뷰티 브랜드가 영상 편수보다 먼저 볼 3가지 (2026)](https://beaus.co.kr/column/tiktok-agency-for-beauty-brands/) — 뷰티 브랜드는 틱톡 에이전시를 영상 편수보다 계정 소유·광고 권한·판매 채널 3가지로 고른다. 2026년 새 광고는 인증된 틱톡 프로필에서 나가고, 틱톡샵은 2027년 3월 한국에 열린다. 제안서 비교표와 계약 전 체크리스트를 정리했다.
+- [화장품 광고 대행사 고르는 법: 검수 기준 4가지와 견적·성과 자료 6가지 (2026)](https://beaus.co.kr/column/cosmetics-advertising-agency-guide/) — 화장품 광고 대행사는 매체 단가와 함께 문구 검수 체계와 결과표를 보고 고른다. 2026년 12월 1일 식약처 발표에서 적발 부당광고 127건 중 121건(95%)이 의약품 오인 광고였고, 11월 30일 금지표현 지침이 바뀌었다. 검수 기준 4가지와 견적·검수 때 요청할 자료…
 - [뷰티 브랜드 인스타 마케팅 대행, 고르는 법·비용·성과 기준 6가지 (2026)](https://beaus.co.kr/column/beauty-instagram-marketing-agency/) — 뷰티 브랜드 인스타 마케팅 대행은 견적을 운영비·제작비·크리에이터 비용·광고 실집행액·수수료 5개 항목으로 나눠 받고, 성과는 목표별 지표 1개와 평가 기간을 계약서에 적는다. 공개된 업계 공통 요율은 2026년 12월 22일 기준 확인되지 않아 6가지 기준으로 같은 조건을 비교한다.
 - [뷰티 브랜드 릴스 마케팅 전략 2026: 사례 3개로 고르는 운영 기준](https://beaus.co.kr/column/beauty-reels-strategy-2026/) — 뷰티 브랜드 릴스 전략은 인지·방문·구매 목표에 맞는 장면과 측정을 짝짓는다. 시장경제신문(2026-10-08)이 보도한 유이크 팝업 관련 릴스는 누적 약 600만 조회지만 방문 전환은 미공개다. 3개 사례와 유입 추적·판단 보류 기준을 정리했다.
 - [러쉬 공병 회수를 보상보다 다시 오는 동선으로 읽는 이유](https://beaus.co.kr/column/2027-beauty-trend/lush-return-habit/) — 러쉬 공병 회수를 보상 크기보다 반환 수고와 방문 동선으로 읽는다. Lush 보고 페이지 기준 FY 2025 회수 300만 개 이상, 26개 시장 운영 기록으로 화장품 회수 동선의 판단 기준을 정리했다.
