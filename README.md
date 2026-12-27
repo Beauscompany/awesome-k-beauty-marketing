@@ -298,6 +298,7 @@ Maintainer-authored articles, not independent reporting. Each entry links to the
 
 Guides for brands entering Korea and for beauty creators. Newest first.
 
+- [TikTok Shop Affiliate Program: A K-beauty Creator Guide](https://beausglobal.com/guide/k-beauty-tiktok-shop-affiliate/) — Join the TikTok Shop affiliate program at 1,000 followers (US, 18+). How the 30-day pilot, 1–80% commissions, samples, payouts and FTC disclosure work.
 - [K-beauty Product Tester: Where to Apply, and 5 Things to Check First](https://beausglobal.com/creators/guide/k-beauty-product-tester/)
 - [Dr.Melaxin Ambassador Program 2026: Perks and How to Apply](https://beausglobal.com/guide/dr-melaxin-ambassador-program/) — Dr.Melaxin's US ambassador page, checked Dec 21, 2026: a $300 store-credit monthly reward, PR packages, and an Apply Now form that showed file not found.
 - [K-beauty Ambassador Programs Compared: 7 Brands for Creators](https://beausglobal.com/guide/k-beauty-ambassador-programs-compared/) — TIRTIR, Beauty of Joseon, Round Lab, COSRX, Biodance, medicube and Anua side by side: where you apply, who qualifies, what pay is public, what you owe.
