@@ -368,6 +368,7 @@ Guides for brands entering Korea and for beauty creators. Newest first.
 
 Columns and insight notes on Olive Young, creators and K-beauty marketing in Korea. Titles and summaries are in Korean. Newest first.
 
+- [약국 화장품 성분 2027: 올리브영 순위표에 없던 아젤라산](https://beaus.co.kr/column/2027-beauty-trend/pharmacy-cosmetics-ingredients/) — 225일 동안 올리브영 인기 100위 제품 이름에 아젤라산은 0개, 검색은 4.1배. 약국 화장품과 순위표를 겹쳐 본 2027년 국내 성분 예상 순위와 세 가지 신호.
 - [화장품 브랜드 네이밍, 이름은 검색창의 한 칸이다](https://beaus.co.kr/column/2027-beauty-trend/cosmetics-brand-naming/) — 화장품 브랜드 네이밍은 예쁜 단어 고르기가 아니라 검색창 자동완성 한 칸을 차지하는 일이다. 지식재산처 2025년 상표출원 324,926건과 오픈서베이 검색 채널 응답으로 뷰스컴퍼니의 브랜드명 짓기 판단 기준을 정리했다.
 - [일본 인플루언서 마케팅, 큐텐 메가와리와 한 달력으로 짜야 하는 이유](https://beaus.co.kr/column/2027-beauty-trend/japan-influencer-qoo10/) — 일본 인플루언서 마케팅을 한국 계획과 따로 짜면 늦다고 뷰스컴퍼니는 본다. Qoo10 공식 안내의 연 4회 메가와리와 일본 총무성 조사를 바탕으로 한 달력 판단 기준을 정리했다.
 - [2027 성분 마케팅 트렌드: 한국에서 검색이 준 성분, 미국에서는 늘었다](https://beaus.co.kr/column/2027-beauty-trend/ingredient-marketing-trend/) — PDRN 구글 검색은 1년 새 한국 33% 감소, 미국 3.3배. 올리브영 Top100 전성분·후기와 4개국 검색량·틱톡 버즈로 본 2027 성분 마케팅 트렌드와 내년 예상.
