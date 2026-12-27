@@ -368,6 +368,11 @@ Guides for brands entering Korea and for beauty creators. Newest first.
 
 Columns and insight notes on Olive Young, creators and K-beauty marketing in Korea. Titles and summaries are in Korean. Newest first.
 
+- [2027 니치 향수 마케팅: 30만원대 향수는 무엇을 보여 줘야 팔리나](https://beaus.co.kr/column/niche-fragrance-marketing-2027/) — 30만원대 향수는 사기 전에 맡아 볼 길부터 검토한다. 9,000원 샘플, 홈 시향과 쿠폰을 묶은 행사 매출 68% 증가, 국내 향수 브랜드의 617억원 매출로 2027년 기준을 정리했다.
+- [줄 서는 매장 다음은? 2027 뷰티 팝업은 재방문과 근무표로 잰다](https://beaus.co.kr/column/experience-store-queue-2027/) — 2026년 상반기 팝업은 2,130건으로 44.9% 늘었다. 런던베이글뮤지엄의 성장과 노동부 감독 결과를 함께 놓고, 2027년 뷰티 팝업이 줄 길이 대신 잴 지표를 정리했다.
+- [비건·클린뷰티 표시, 2027년에는 근거 4칸을 붙인다](https://beaus.co.kr/column/vegan-clean-beauty-2027/) — 비건 화장품 정의 3가지, 2026년 11월 30일 나온 환경성 표시·광고 가이드라인, 9월 27일 적용된 EU 지침을 바탕으로 비건·클린뷰티 문구 옆에 보여 줄 근거 4칸을 정리했다.
+- [2027 뷰티 라이브커머스, 방송을 켜기 전에 확인할 세 가지](https://beaus.co.kr/column/beauty-live-commerce-2027/) — 2025년 국내 주요 라이브커머스 플랫폼의 방송 수는 14.9% 줄고 방송당 매출은 61.1% 늘었다. 그립·네이버·카카오·올리브영·틱톡샵의 지금 상태와, 뷰티 브랜드가 방송을 열지 말지 정하는 세 가지 기준을 숫자로 정리했다.
+- [뷰티 초개인화는 어디까지 왔나: 맞춤 판매업소 223곳, 피부 진단 100만 건](https://beaus.co.kr/column/beauty-personalization-ai-2027/) — 맞춤형화장품 판매업소는 2026년 10월 223곳이고 올리브영 피부 진단은 100만 건을 넘었다. 2027년 뷰티 초개인화가 실제로 쓰이는 곳과 브랜드가 상품 정보에 적을 4가지를 정리했다.
 - [포브스에서 창업가를 15번 만나고, 뷰티에 남은 질문 다섯 가지](https://beaus.co.kr/blog/insight/forbes-interview-five-questions/) — 포브스코리아에서 15개 회사의 창업가를 만나고 뷰티에 남은 질문 다섯 가지. 직접 만들지, 어디까지 넓힐지, 브랜드를 어떻게 키울지, 데이터를 어떻게 모을지, 언제 방향을 바꿀지를 2021년 12월~2023년 2월 연재와 함께 정리했습니다.
 - [약국 화장품 성분 2027: 올리브영 순위표에 없던 아젤라산](https://beaus.co.kr/column/2027-beauty-trend/pharmacy-cosmetics-ingredients/) — 225일 동안 올리브영 인기 100위 제품 이름에 아젤라산은 0개, 검색은 4.1배. 약국 화장품과 순위표를 겹쳐 본 2027년 국내 성분 예상 순위와 세 가지 신호.
 - [화장품 브랜드 네이밍, 이름은 검색창의 한 칸이다](https://beaus.co.kr/column/2027-beauty-trend/cosmetics-brand-naming/) — 화장품 브랜드 네이밍은 예쁜 단어 고르기가 아니라 검색창 자동완성 한 칸을 차지하는 일이다. 지식재산처 2025년 상표출원 324,926건과 오픈서베이 검색 채널 응답으로 뷰스컴퍼니의 브랜드명 짓기 판단 기준을 정리했다.
