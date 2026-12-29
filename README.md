@@ -368,6 +368,7 @@ Guides for brands entering Korea and for beauty creators. Newest first.
 
 Columns and insight notes on Olive Young, creators and K-beauty marketing in Korea. Titles and summaries are in Korean. Newest first.
 
+- [무신사 뷰티 갈아타영, 검색 12배 뒤에 남은 것](https://beaus.co.kr/column/musinsa-beauty-ranking-next-day/) — 무신사 뷰티 갈아타영 첫날, 네이버 검색은 10월 하루 평균의 12배로 뛰었다. 행사가 지나간 뒤 관심은 얼마나 남았고 반사익은 어느 브랜드가 봤는지, 11월 품절 이슈부터 12월 순위표까지 따라가 봤다.
 - [2027 니치 향수 마케팅: 30만원대 향수는 무엇을 보여 줘야 팔리나](https://beaus.co.kr/column/niche-fragrance-marketing-2027/) — 30만원대 향수는 사기 전에 맡아 볼 길부터 검토한다. 9,000원 샘플, 홈 시향과 쿠폰을 묶은 행사 매출 68% 증가, 국내 향수 브랜드의 617억원 매출로 2027년 기준을 정리했다.
 - [줄 서는 매장 다음은? 2027 뷰티 팝업은 재방문과 근무표로 잰다](https://beaus.co.kr/column/experience-store-queue-2027/) — 2026년 상반기 팝업은 2,130건으로 44.9% 늘었다. 런던베이글뮤지엄의 성장과 노동부 감독 결과를 함께 놓고, 2027년 뷰티 팝업이 줄 길이 대신 잴 지표를 정리했다.
 - [비건·클린뷰티 표시, 2027년에는 근거 4칸을 붙인다](https://beaus.co.kr/column/vegan-clean-beauty-2027/) — 비건 화장품 정의 3가지, 2026년 11월 30일 나온 환경성 표시·광고 가이드라인, 9월 27일 적용된 EU 지침을 바탕으로 비건·클린뷰티 문구 옆에 보여 줄 근거 4칸을 정리했다.
