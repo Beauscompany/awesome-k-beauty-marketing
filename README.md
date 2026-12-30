@@ -298,6 +298,7 @@ Maintainer-authored articles, not independent reporting. Each entry links to the
 
 Guides for brands entering Korea and for beauty creators. Newest first.
 
+- [K-beauty Japan Launch Agency: 5 Key Roles](https://beausglobal.com/guide/k-beauty-japan-launch-agency/) — Which Korean agencies help K-beauty brands launch in Japan? Compare 5 roles: importer, store operator, review platform, creators and Seoul marketing.
 - [How K-beauty Creators Make Money: What's Left After Costs](https://beausglobal.com/guide/how-k-beauty-creators-make-money/) — How K-beauty creators make money from fees, affiliate commission and community, in which order to combine them, and what is left once costs come off.
 - [TikTok Shop Affiliate Program: A K-beauty Creator Guide](https://beausglobal.com/guide/k-beauty-tiktok-shop-affiliate/) — Join the TikTok Shop affiliate program at 1,000 followers (US, 18+). How the 30-day pilot, 1–80% commissions, samples, payouts and FTC disclosure work.
 - [K-beauty Product Tester: Where to Apply, and 5 Things to Check First](https://beausglobal.com/creators/guide/k-beauty-product-tester/)
