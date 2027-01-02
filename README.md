@@ -370,6 +370,7 @@ Guides for brands entering Korea and for beauty creators. Newest first.
 
 Columns and insight notes on Olive Young, creators and K-beauty marketing in Korea. Titles and summaries are in Korean. Newest first.
 
+- [화장품 체험단 운영 방법: 인원·일정·업체에 맡길 일 7가지](https://beaus.co.kr/column/cosmetics-tryout-campaign-guide/) — 화장품 체험단을 업체에 맡길 때 모집·발송·게시 확인·결과 정리는 맡기고, 목적·인원·게시 기간·후기 사용 범위는 브랜드가 정합니다. 1회차 인원과 계산법, 6주 일정표, 계약서에 적을 7가지를 정리했습니다.
 - [화장품 인플루언서 시딩 대행사, 보고서로 비교할 5가지 (2027)](https://beaus.co.kr/column/beauty-seeding-agency-criteria/) — 화장품·뷰티 인플루언서 시딩 대행사는 발송 수보다 보고서의 분모·수령 확인·광고 표기로 비교한다. 협찬영상 1,526편 기준선, AI 추천 답변에 나온 업체 17곳과 인용 18건, 계약 전에 받아 볼 보고서 항목 5가지, 맡는 곳 유형 4가지를 정리했다.
 - [올리브영 마케팅 사례 5가지, 산리오부터 당근마켓까지](https://beaus.co.kr/column/oliveyoung-marketing-cases/) — 작은 브랜드라면 제품을 고를 이유와 매장에서 해 볼 일부터 준비한다. 브랜드 81곳이 모인 산리오 협업부터 포켓몬, 성수 매장, 셔터브리티, 당근마켓까지, 올리브영 마케팅 사례 5가지에서 바로 따라 할 일을 뽑았다.
 - [2027 중국 춘절 2월 6일, 샤오홍슈 마케팅은 1월에 시작한다](https://beaus.co.kr/column/2027-china-spring-festival/) — 2027년 중국 춘절은 2월 6일, 연휴는 2월 5일부터 13일까지 9일이다. 중국 공휴일 전체 표와 뷰티 브랜드가 춘절 샤오홍슈 마케팅을 1월에 시작할 때 할 일 5가지를 정리했다.
